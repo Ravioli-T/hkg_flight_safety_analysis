@@ -1,0 +1,830 @@
+2025-12-03 02:35:29 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:35:29 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 02:35:29 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:35:29 - skytrax_collector - INFO - 开始采集 5 家航空公司的评论数据
+2025-12-03 02:35:29 - skytrax_collector - INFO - [1/5] 处理航空公司: CX
+2025-12-03 02:35:29 - skytrax_collector - INFO - 开始采集 CX 的评论数据（最多 5 页）
+2025-12-03 02:35:29 - skytrax_collector - INFO - [CX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/cathay-pacific
+2025-12-03 02:35:35 - skytrax_collector - WARNING - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific: HTTP 404
+2025-12-03 02:35:35 - skytrax_collector - WARNING - [CX] 第 1 页无评论数据
+2025-12-03 02:35:37 - skytrax_collector - INFO - [CX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/cathay-pacific/page/2/
+2025-12-03 02:35:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific/page/2/: 找到 2 个评论容器
+2025-12-03 02:35:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific/page/2/: 成功解析 1 条评论
+2025-12-03 02:35:42 - skytrax_collector - INFO - [CX] 第 2 页采集到 1 条评论
+2025-12-03 02:35:42 - skytrax_collector - WARNING - 用户中断采集
+2025-12-03 02:42:28 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:42:28 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 02:42:28 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:42:28 - skytrax_collector - INFO - 开始采集 2 家航空公司的评论数据
+2025-12-03 02:42:28 - skytrax_collector - INFO - [1/2] 处理航空公司: CX
+2025-12-03 02:42:29 - skytrax_collector - INFO - 开始采集 CX 的评论数据（最多 3 页）
+2025-12-03 02:42:29 - skytrax_collector - INFO - [CX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways
+2025-12-03 02:42:33 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 找到 28 个评论容器
+2025-12-03 02:42:33 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 成功解析 14 条评论
+2025-12-03 02:42:33 - skytrax_collector - INFO - [CX] 第 1 页采集到 14 条评论
+2025-12-03 02:42:36 - skytrax_collector - INFO - [CX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/
+2025-12-03 02:42:41 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 找到 28 个评论容器
+2025-12-03 02:42:41 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 成功解析 14 条评论
+2025-12-03 02:42:41 - skytrax_collector - INFO - [CX] 第 2 页采集到 14 条评论
+2025-12-03 02:42:43 - skytrax_collector - INFO - [CX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/
+2025-12-03 02:42:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 找到 27 个评论容器
+2025-12-03 02:42:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 成功解析 14 条评论
+2025-12-03 02:42:48 - skytrax_collector - INFO - [CX] 第 3 页采集到 14 条评论
+2025-12-03 02:42:48 - skytrax_collector - INFO - [CX] 采集完成，共 42 条评论
+2025-12-03 02:42:48 - skytrax_collector - INFO - [CX] 采集到 42 条评论
+2025-12-03 02:42:52 - skytrax_collector - INFO - [2/2] 处理航空公司: D7
+2025-12-03 02:42:52 - skytrax_collector - INFO - 开始采集 D7 的评论数据（最多 5 页）
+2025-12-03 02:42:52 - skytrax_collector - INFO - [D7] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/airasia
+2025-12-03 02:42:57 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia: 找到 28 个评论容器
+2025-12-03 02:42:57 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia: 成功解析 14 条评论
+2025-12-03 02:42:57 - skytrax_collector - INFO - [D7] 第 1 页采集到 14 条评论
+2025-12-03 02:42:59 - skytrax_collector - INFO - [D7] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/airasia/page/2/
+2025-12-03 02:43:04 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/2/: 找到 29 个评论容器
+2025-12-03 02:43:04 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/2/: 成功解析 14 条评论
+2025-12-03 02:43:04 - skytrax_collector - INFO - [D7] 第 2 页采集到 14 条评论
+2025-12-03 02:43:07 - skytrax_collector - INFO - [D7] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/airasia/page/3/
+2025-12-03 02:43:11 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/3/: 找到 27 个评论容器
+2025-12-03 02:43:11 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/3/: 成功解析 14 条评论
+2025-12-03 02:43:11 - skytrax_collector - INFO - [D7] 第 3 页采集到 14 条评论
+2025-12-03 02:43:13 - skytrax_collector - INFO - [D7] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/airasia/page/4/
+2025-12-03 02:43:16 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/4/: 找到 28 个评论容器
+2025-12-03 02:43:16 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/4/: 成功解析 14 条评论
+2025-12-03 02:43:16 - skytrax_collector - INFO - [D7] 第 4 页采集到 14 条评论
+2025-12-03 02:43:19 - skytrax_collector - INFO - [D7] 正在采集第 5 页: https://www.airlinequality.com/airline-reviews/airasia/page/5/
+2025-12-03 02:43:23 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/5/: 找到 30 个评论容器
+2025-12-03 02:43:23 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/5/: 成功解析 14 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - [D7] 第 5 页采集到 14 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - [D7] 采集完成，共 70 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - [D7] 采集到 70 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - 去重前: 112 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - 去除 28 条重复评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - 去重后: 84 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - 相关航线评论数量 (3) 少于10条，保留所有评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - 筛选后: 84 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - 采集完成！共 84 条评论
+2025-12-03 02:43:23 - skytrax_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\comfort_reviews_raw.csv
+2025-12-03 02:43:23 - skytrax_collector - INFO - 文件大小: 51923 字节
+2025-12-03 02:43:23 - skytrax_collector - INFO - 共 84 条记录
+2025-12-03 02:43:23 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:43:23 - skytrax_collector - INFO - 采集统计信息
+2025-12-03 02:43:23 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:43:23 - skytrax_collector - INFO - 总评论数: 84
+2025-12-03 02:43:23 - skytrax_collector - INFO - 
+各航空公司评论数量:
+2025-12-03 02:43:23 - skytrax_collector - INFO -   D7: 52 条
+2025-12-03 02:43:23 - skytrax_collector - INFO -   CX: 32 条
+2025-12-03 02:43:23 - skytrax_collector - INFO - 
+平均总体评分: 4.45
+2025-12-03 02:43:23 - skytrax_collector - INFO - 
+各航空公司平均评分:
+2025-12-03 02:43:23 - skytrax_collector - INFO -   CX: 4.97
+2025-12-03 02:43:23 - skytrax_collector - INFO -   D7: 4.14
+2025-12-03 02:43:23 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:43:23 - skytrax_collector - INFO - 采集任务完成！
+2025-12-03 02:54:45 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:54:45 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 02:54:45 - skytrax_collector - INFO - ============================================================
+2025-12-03 02:54:45 - skytrax_collector - INFO - 开始采集 5 家航空公司的评论数据
+2025-12-03 02:54:45 - skytrax_collector - INFO - [1/5] 处理航空公司: CX
+2025-12-03 02:54:46 - skytrax_collector - INFO - 开始采集 CX 的评论数据（最多 4 页）
+2025-12-03 02:54:46 - skytrax_collector - INFO - [CX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways
+2025-12-03 02:54:50 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 找到 28 个评论容器
+2025-12-03 02:54:50 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 成功解析 14 条评论
+2025-12-03 02:54:50 - skytrax_collector - INFO - [CX] 第 1 页采集到 14 条评论
+2025-12-03 02:54:52 - skytrax_collector - INFO - [CX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/
+2025-12-03 02:54:55 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 找到 28 个评论容器
+2025-12-03 02:54:55 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 成功解析 14 条评论
+2025-12-03 02:54:55 - skytrax_collector - INFO - [CX] 第 2 页采集到 14 条评论
+2025-12-03 02:54:58 - skytrax_collector - INFO - [CX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/
+2025-12-03 02:55:01 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 找到 27 个评论容器
+2025-12-03 02:55:01 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 成功解析 14 条评论
+2025-12-03 02:55:01 - skytrax_collector - INFO - [CX] 第 3 页采集到 14 条评论
+2025-12-03 02:55:04 - skytrax_collector - INFO - [CX] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/4/
+2025-12-03 02:55:07 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/4/: 找到 29 个评论容器
+2025-12-03 02:55:07 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/4/: 成功解析 14 条评论
+2025-12-03 02:55:07 - skytrax_collector - INFO - [CX] 第 4 页采集到 14 条评论
+2025-12-03 02:55:07 - skytrax_collector - INFO - [CX] 采集完成，共 56 条评论
+2025-12-03 02:55:07 - skytrax_collector - INFO - [CX] 采集到 56 条评论
+2025-12-03 02:55:12 - skytrax_collector - INFO - [2/5] 处理航空公司: UO
+2025-12-03 02:55:12 - skytrax_collector - WARNING - [UO] URL无效，跳过: https://www.airlinequality.com/airline-reviews/hk-express/
+2025-12-03 02:55:12 - skytrax_collector - INFO - [3/5] 处理航空公司: 9C
+2025-12-03 02:55:13 - skytrax_collector - INFO - 开始采集 9C 的评论数据（最多 5 页）
+2025-12-03 02:55:13 - skytrax_collector - INFO - [9C] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/spring
+2025-12-03 02:55:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring: 找到 28 个评论容器
+2025-12-03 02:55:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring: 成功解析 14 条评论
+2025-12-03 02:55:17 - skytrax_collector - INFO - [9C] 第 1 页采集到 14 条评论
+2025-12-03 02:55:20 - skytrax_collector - INFO - [9C] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/spring/page/2/
+2025-12-03 02:55:25 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/2/: 找到 30 个评论容器
+2025-12-03 02:55:25 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/2/: 成功解析 14 条评论
+2025-12-03 02:55:25 - skytrax_collector - INFO - [9C] 第 2 页采集到 14 条评论
+2025-12-03 02:55:27 - skytrax_collector - INFO - [9C] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/spring/page/3/
+2025-12-03 02:55:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/3/: 找到 28 个评论容器
+2025-12-03 02:55:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/3/: 成功解析 14 条评论
+2025-12-03 02:55:31 - skytrax_collector - INFO - [9C] 第 3 页采集到 14 条评论
+2025-12-03 02:55:34 - skytrax_collector - INFO - [9C] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/spring/page/4/
+2025-12-03 02:55:38 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/4/: 找到 27 个评论容器
+2025-12-03 02:55:38 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/4/: 成功解析 14 条评论
+2025-12-03 02:55:38 - skytrax_collector - INFO - [9C] 第 4 页采集到 14 条评论
+2025-12-03 02:55:41 - skytrax_collector - INFO - [9C] 正在采集第 5 页: https://www.airlinequality.com/airline-reviews/spring/page/5/
+2025-12-03 02:57:36 - skytrax_collector - ERROR - 页面 https://www.airlinequality.com/airline-reviews/spring/page/5/: 请求失败 - HTTPSConnectionPool(host='www.airlinequality.com', port=443): Max retries exceeded with url: /airline-reviews/spring/page/5/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-12-03 02:57:36 - skytrax_collector - WARNING - [9C] 第 5 页无评论数据
+2025-12-03 02:57:36 - skytrax_collector - INFO - [9C] 采集完成，共 56 条评论
+2025-12-03 02:57:36 - skytrax_collector - INFO - [9C] 采集到 56 条评论
+2025-12-03 02:57:39 - skytrax_collector - INFO - [4/5] 处理航空公司: D7
+2025-12-03 02:59:34 - skytrax_collector - WARNING - [D7] URL无效，跳过: https://www.airlinequality.com/airline-reviews/airasia-x/
+2025-12-03 02:59:34 - skytrax_collector - INFO - [5/5] 处理航空公司: CI
+2025-12-03 03:02:09 - skytrax_collector - WARNING - 用户中断采集
+2025-12-03 03:02:12 - skytrax_collector - INFO - ============================================================
+2025-12-03 03:02:12 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 03:02:12 - skytrax_collector - INFO - ============================================================
+2025-12-03 03:02:12 - skytrax_collector - INFO - 开始采集 5 家航空公司的评论数据
+2025-12-03 03:02:12 - skytrax_collector - INFO - [1/5] 处理航空公司: CX
+2025-12-03 03:02:14 - skytrax_collector - INFO - 开始采集 CX 的评论数据（最多 3 页）
+2025-12-03 03:02:14 - skytrax_collector - INFO - [CX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways
+2025-12-03 03:02:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 找到 28 个评论容器
+2025-12-03 03:02:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 成功解析 14 条评论
+2025-12-03 03:02:17 - skytrax_collector - INFO - [CX] 第 1 页采集到 14 条评论
+2025-12-03 03:02:19 - skytrax_collector - INFO - [CX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/
+2025-12-03 03:02:23 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 找到 28 个评论容器
+2025-12-03 03:02:23 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 成功解析 14 条评论
+2025-12-03 03:02:23 - skytrax_collector - INFO - [CX] 第 2 页采集到 14 条评论
+2025-12-03 03:02:25 - skytrax_collector - INFO - [CX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/
+2025-12-03 03:02:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 找到 27 个评论容器
+2025-12-03 03:02:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 成功解析 14 条评论
+2025-12-03 03:02:29 - skytrax_collector - INFO - [CX] 第 3 页采集到 14 条评论
+2025-12-03 03:02:29 - skytrax_collector - INFO - [CX] 采集完成，共 42 条评论
+2025-12-03 03:02:29 - skytrax_collector - INFO - [CX] 采集到 42 条评论
+2025-12-03 03:02:33 - skytrax_collector - INFO - [2/5] 处理航空公司: UO
+2025-12-03 03:02:34 - skytrax_collector - WARNING - [UO] URL无效，跳过: https://www.airlinequality.com/airline-reviews/hk-express/
+2025-12-03 03:02:34 - skytrax_collector - INFO - [3/5] 处理航空公司: 9C
+2025-12-03 03:02:34 - skytrax_collector - INFO - 开始采集 9C 的评论数据（最多 3 页）
+2025-12-03 03:02:34 - skytrax_collector - INFO - [9C] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/spring
+2025-12-03 03:02:38 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring: 找到 28 个评论容器
+2025-12-03 03:02:38 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring: 成功解析 14 条评论
+2025-12-03 03:02:38 - skytrax_collector - INFO - [9C] 第 1 页采集到 14 条评论
+2025-12-03 03:02:41 - skytrax_collector - INFO - [9C] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/spring/page/2/
+2025-12-03 03:02:43 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/2/: 找到 30 个评论容器
+2025-12-03 03:02:43 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/2/: 成功解析 14 条评论
+2025-12-03 03:02:43 - skytrax_collector - INFO - [9C] 第 2 页采集到 14 条评论
+2025-12-03 03:02:46 - skytrax_collector - INFO - [9C] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/spring/page/3/
+2025-12-03 03:02:49 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/3/: 找到 28 个评论容器
+2025-12-03 03:02:49 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/spring/page/3/: 成功解析 14 条评论
+2025-12-03 03:02:49 - skytrax_collector - INFO - [9C] 第 3 页采集到 14 条评论
+2025-12-03 03:02:49 - skytrax_collector - INFO - [9C] 采集完成，共 42 条评论
+2025-12-03 03:02:49 - skytrax_collector - INFO - [9C] 采集到 42 条评论
+2025-12-03 03:02:53 - skytrax_collector - INFO - [4/5] 处理航空公司: D7
+2025-12-03 03:02:53 - skytrax_collector - INFO - 开始采集 D7 的评论数据（最多 3 页）
+2025-12-03 03:02:53 - skytrax_collector - INFO - [D7] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/airasia
+2025-12-03 03:02:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia: 找到 28 个评论容器
+2025-12-03 03:02:57 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia: 成功解析 14 条评论
+2025-12-03 03:02:57 - skytrax_collector - INFO - [D7] 第 1 页采集到 14 条评论
+2025-12-03 03:02:59 - skytrax_collector - INFO - [D7] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/airasia/page/2/
+2025-12-03 03:03:03 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/2/: 找到 29 个评论容器
+2025-12-03 03:03:03 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/2/: 成功解析 14 条评论
+2025-12-03 03:03:03 - skytrax_collector - INFO - [D7] 第 2 页采集到 14 条评论
+2025-12-03 03:03:05 - skytrax_collector - INFO - [D7] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/airasia/page/3/
+2025-12-03 03:03:08 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/3/: 找到 27 个评论容器
+2025-12-03 03:03:08 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/airasia/page/3/: 成功解析 14 条评论
+2025-12-03 03:03:08 - skytrax_collector - INFO - [D7] 第 3 页采集到 14 条评论
+2025-12-03 03:03:08 - skytrax_collector - INFO - [D7] 采集完成，共 42 条评论
+2025-12-03 03:03:08 - skytrax_collector - INFO - [D7] 采集到 42 条评论
+2025-12-03 03:03:12 - skytrax_collector - INFO - [5/5] 处理航空公司: CI
+2025-12-03 03:03:12 - skytrax_collector - INFO - 开始采集 CI 的评论数据（最多 3 页）
+2025-12-03 03:03:12 - skytrax_collector - INFO - [CI] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/china-airlines
+2025-12-03 03:03:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/china-airlines: 找到 27 个评论容器
+2025-12-03 03:03:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/china-airlines: 成功解析 14 条评论
+2025-12-03 03:03:17 - skytrax_collector - INFO - [CI] 第 1 页采集到 14 条评论
+2025-12-03 03:03:20 - skytrax_collector - INFO - [CI] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/china-airlines/page/2/
+2025-12-03 03:03:24 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/china-airlines/page/2/: 找到 28 个评论容器
+2025-12-03 03:03:24 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/china-airlines/page/2/: 成功解析 14 条评论
+2025-12-03 03:03:24 - skytrax_collector - INFO - [CI] 第 2 页采集到 14 条评论
+2025-12-03 03:03:26 - skytrax_collector - INFO - [CI] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/china-airlines/page/3/
+2025-12-03 03:03:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/china-airlines/page/3/: 找到 29 个评论容器
+2025-12-03 03:03:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/china-airlines/page/3/: 成功解析 14 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - [CI] 第 3 页采集到 14 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - [CI] 采集完成，共 42 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - [CI] 采集到 42 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - 去重前: 168 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - 去除 40 条重复评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - 去重后: 128 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - 相关航线评论数量 (6) 少于10条，保留所有评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - 筛选后: 128 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - 采集完成！共 128 条评论
+2025-12-03 03:03:31 - skytrax_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\comfort_reviews_raw.csv
+2025-12-03 03:03:31 - skytrax_collector - INFO - 文件大小: 77995 字节
+2025-12-03 03:03:31 - skytrax_collector - INFO - 共 128 条记录
+2025-12-03 03:03:31 - skytrax_collector - INFO - ============================================================
+2025-12-03 03:03:31 - skytrax_collector - INFO - 采集统计信息
+2025-12-03 03:03:31 - skytrax_collector - INFO - ============================================================
+2025-12-03 03:03:31 - skytrax_collector - INFO - 总评论数: 128
+2025-12-03 03:03:31 - skytrax_collector - INFO - 
+各航空公司评论数量:
+2025-12-03 03:03:31 - skytrax_collector - INFO -   CX: 32 条
+2025-12-03 03:03:31 - skytrax_collector - INFO -   9C: 32 条
+2025-12-03 03:03:31 - skytrax_collector - INFO -   D7: 32 条
+2025-12-03 03:03:31 - skytrax_collector - INFO -   CI: 32 条
+2025-12-03 03:03:31 - skytrax_collector - INFO - 
+平均总体评分: 4.63
+2025-12-03 03:03:31 - skytrax_collector - INFO - 
+各航空公司平均评分:
+2025-12-03 03:03:31 - skytrax_collector - INFO -   9C: 3.00
+2025-12-03 03:03:31 - skytrax_collector - INFO -   CI: 6.67
+2025-12-03 03:03:31 - skytrax_collector - INFO -   CX: 4.97
+2025-12-03 03:03:31 - skytrax_collector - INFO -   D7: 3.90
+2025-12-03 03:03:31 - skytrax_collector - INFO - ============================================================
+2025-12-03 03:03:31 - skytrax_collector - INFO - 采集任务完成！
+2025-12-03 08:08:18 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:08:18 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 08:08:18 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:08:18 - skytrax_collector - INFO - 开始采集 7 家航空公司的评论数据
+2025-12-03 08:08:18 - skytrax_collector - INFO - [1/7] 处理航空公司: CX
+2025-12-03 08:08:37 - skytrax_collector - INFO - 开始采集 CX 的评论数据（最多 3 页）
+2025-12-03 08:08:37 - skytrax_collector - INFO - [CX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways
+2025-12-03 08:08:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 找到 28 个评论容器
+2025-12-03 08:08:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 成功解析 14 条评论
+2025-12-03 08:08:42 - skytrax_collector - INFO - [CX] 第 1 页采集到 14 条评论
+2025-12-03 08:08:45 - skytrax_collector - INFO - [CX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/
+2025-12-03 08:08:49 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 找到 28 个评论容器
+2025-12-03 08:08:49 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 成功解析 14 条评论
+2025-12-03 08:08:49 - skytrax_collector - INFO - [CX] 第 2 页采集到 14 条评论
+2025-12-03 08:08:52 - skytrax_collector - INFO - [CX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/
+2025-12-03 08:08:55 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 找到 27 个评论容器
+2025-12-03 08:08:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 成功解析 14 条评论
+2025-12-03 08:08:56 - skytrax_collector - INFO - [CX] 第 3 页采集到 14 条评论
+2025-12-03 08:08:56 - skytrax_collector - INFO - [CX] 采集完成，共 42 条评论
+2025-12-03 08:08:56 - skytrax_collector - INFO - [CX] 采集到 42 条评论
+2025-12-03 08:09:00 - skytrax_collector - INFO - [2/7] 处理航空公司: JL
+2025-12-03 08:09:01 - skytrax_collector - INFO - 开始采集 JL 的评论数据（最多 3 页）
+2025-12-03 08:09:01 - skytrax_collector - INFO - [JL] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/japan-airlines
+2025-12-03 08:09:05 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 找到 13 个评论容器
+2025-12-03 08:09:05 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 成功解析 8 条评论
+2025-12-03 08:09:05 - skytrax_collector - INFO - [JL] 第 1 页采集到 8 条评论
+2025-12-03 08:09:08 - skytrax_collector - INFO - [JL] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/
+2025-12-03 08:09:12 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 找到 30 个评论容器
+2025-12-03 08:09:12 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 成功解析 14 条评论
+2025-12-03 08:09:12 - skytrax_collector - INFO - [JL] 第 2 页采集到 14 条评论
+2025-12-03 08:09:15 - skytrax_collector - INFO - [JL] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/
+2025-12-03 08:09:19 - skytrax_collector - WARNING - 用户中断采集
+2025-12-03 08:11:48 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:11:48 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 08:11:48 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:11:48 - skytrax_collector - INFO - 开始采集 7 家航空公司的评论数据
+2025-12-03 08:11:48 - skytrax_collector - INFO - [1/7] 处理航空公司: CX
+2025-12-03 08:11:49 - skytrax_collector - INFO - 开始采集 CX 的评论数据（最多 3 页）
+2025-12-03 08:11:49 - skytrax_collector - INFO - [CX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways
+2025-12-03 08:11:52 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 找到 28 个评论容器
+2025-12-03 08:11:52 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 成功解析 14 条评论
+2025-12-03 08:11:52 - skytrax_collector - INFO - [CX] 第 1 页采集到 14 条评论
+2025-12-03 08:11:54 - skytrax_collector - INFO - [CX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/
+2025-12-03 08:11:57 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 找到 28 个评论容器
+2025-12-03 08:11:57 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 成功解析 14 条评论
+2025-12-03 08:11:57 - skytrax_collector - INFO - [CX] 第 2 页采集到 14 条评论
+2025-12-03 08:12:00 - skytrax_collector - INFO - [CX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/
+2025-12-03 08:12:03 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 找到 27 个评论容器
+2025-12-03 08:12:03 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 成功解析 14 条评论
+2025-12-03 08:12:03 - skytrax_collector - INFO - [CX] 第 3 页采集到 14 条评论
+2025-12-03 08:12:03 - skytrax_collector - INFO - [CX] 采集完成，共 42 条评论
+2025-12-03 08:12:03 - skytrax_collector - INFO - [CX] 采集到 42 条评论
+2025-12-03 08:12:06 - skytrax_collector - INFO - [2/7] 处理航空公司: JL
+2025-12-03 08:12:07 - skytrax_collector - INFO - 开始采集 JL 的评论数据（最多 5 页）
+2025-12-03 08:12:07 - skytrax_collector - INFO - [JL] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/japan-airlines
+2025-12-03 08:12:11 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 找到 13 个评论容器
+2025-12-03 08:12:11 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 成功解析 8 条评论
+2025-12-03 08:12:11 - skytrax_collector - INFO - [JL] 第 1 页采集到 8 条评论
+2025-12-03 08:12:14 - skytrax_collector - INFO - [JL] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/
+2025-12-03 08:12:18 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 找到 30 个评论容器
+2025-12-03 08:12:19 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 成功解析 14 条评论
+2025-12-03 08:12:19 - skytrax_collector - INFO - [JL] 第 2 页采集到 14 条评论
+2025-12-03 08:12:21 - skytrax_collector - INFO - [JL] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/
+2025-12-03 08:12:25 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/: 找到 27 个评论容器
+2025-12-03 08:12:25 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/: 成功解析 14 条评论
+2025-12-03 08:12:25 - skytrax_collector - INFO - [JL] 第 3 页采集到 14 条评论
+2025-12-03 08:12:27 - skytrax_collector - INFO - [JL] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/4/
+2025-12-03 08:12:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/4/: 找到 28 个评论容器
+2025-12-03 08:12:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/4/: 成功解析 14 条评论
+2025-12-03 08:12:31 - skytrax_collector - INFO - [JL] 第 4 页采集到 14 条评论
+2025-12-03 08:12:34 - skytrax_collector - INFO - [JL] 正在采集第 5 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/5/
+2025-12-03 08:12:38 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/5/: 找到 28 个评论容器
+2025-12-03 08:12:38 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/5/: 成功解析 14 条评论
+2025-12-03 08:12:38 - skytrax_collector - INFO - [JL] 第 5 页采集到 14 条评论
+2025-12-03 08:12:38 - skytrax_collector - INFO - [JL] 采集完成，共 64 条评论
+2025-12-03 08:12:38 - skytrax_collector - INFO - [JL] 采集到 64 条评论
+2025-12-03 08:12:42 - skytrax_collector - INFO - [3/7] 处理航空公司: NH
+2025-12-03 08:12:42 - skytrax_collector - INFO - 开始采集 NH 的评论数据（最多 3 页）
+2025-12-03 08:12:42 - skytrax_collector - INFO - [NH] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways
+2025-12-03 08:12:46 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways: 找到 28 个评论容器
+2025-12-03 08:12:46 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways: 成功解析 14 条评论
+2025-12-03 08:12:46 - skytrax_collector - INFO - [NH] 第 1 页采集到 14 条评论
+2025-12-03 08:12:49 - skytrax_collector - INFO - [NH] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/
+2025-12-03 08:12:54 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/: 找到 29 个评论容器
+2025-12-03 08:12:54 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/: 成功解析 14 条评论
+2025-12-03 08:12:54 - skytrax_collector - INFO - [NH] 第 2 页采集到 14 条评论
+2025-12-03 08:12:57 - skytrax_collector - INFO - [NH] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/
+2025-12-03 08:13:01 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/: 找到 28 个评论容器
+2025-12-03 08:13:01 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/: 成功解析 14 条评论
+2025-12-03 08:13:01 - skytrax_collector - INFO - [NH] 第 3 页采集到 14 条评论
+2025-12-03 08:13:01 - skytrax_collector - INFO - [NH] 采集完成，共 42 条评论
+2025-12-03 08:13:01 - skytrax_collector - INFO - [NH] 采集到 42 条评论
+2025-12-03 08:13:06 - skytrax_collector - INFO - [4/7] 处理航空公司: HX
+2025-12-03 08:13:07 - skytrax_collector - INFO - 开始采集 HX 的评论数据（最多 4 页）
+2025-12-03 08:13:07 - skytrax_collector - INFO - [HX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/hong-kong-airlines
+2025-12-03 08:13:11 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines: 找到 28 个评论容器
+2025-12-03 08:13:11 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines: 成功解析 14 条评论
+2025-12-03 08:13:11 - skytrax_collector - INFO - [HX] 第 1 页采集到 14 条评论
+2025-12-03 08:13:13 - skytrax_collector - INFO - [HX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/
+2025-12-03 08:13:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/: 找到 28 个评论容器
+2025-12-03 08:13:17 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/: 成功解析 14 条评论
+2025-12-03 08:13:17 - skytrax_collector - INFO - [HX] 第 2 页采集到 14 条评论
+2025-12-03 08:13:20 - skytrax_collector - INFO - [HX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/
+2025-12-03 08:13:24 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/: 找到 28 个评论容器
+2025-12-03 08:13:24 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/: 成功解析 14 条评论
+2025-12-03 08:13:24 - skytrax_collector - INFO - [HX] 第 3 页采集到 14 条评论
+2025-12-03 08:13:27 - skytrax_collector - INFO - [HX] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/4/
+2025-12-03 08:13:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/4/: 找到 28 个评论容器
+2025-12-03 08:13:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/4/: 成功解析 14 条评论
+2025-12-03 08:13:31 - skytrax_collector - INFO - [HX] 第 4 页采集到 14 条评论
+2025-12-03 08:13:31 - skytrax_collector - INFO - [HX] 采集完成，共 56 条评论
+2025-12-03 08:13:31 - skytrax_collector - INFO - [HX] 采集到 56 条评论
+2025-12-03 08:13:35 - skytrax_collector - INFO - [5/7] 处理航空公司: MH
+2025-12-03 08:13:36 - skytrax_collector - INFO - 开始采集 MH 的评论数据（最多 5 页）
+2025-12-03 08:13:36 - skytrax_collector - INFO - [MH] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines
+2025-12-03 08:13:40 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines: 找到 29 个评论容器
+2025-12-03 08:13:40 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines: 成功解析 14 条评论
+2025-12-03 08:13:40 - skytrax_collector - INFO - [MH] 第 1 页采集到 14 条评论
+2025-12-03 08:13:42 - skytrax_collector - INFO - [MH] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/2/
+2025-12-03 08:13:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/2/: 找到 29 个评论容器
+2025-12-03 08:13:49 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/2/: 成功解析 14 条评论
+2025-12-03 08:13:49 - skytrax_collector - INFO - [MH] 第 2 页采集到 14 条评论
+2025-12-03 08:13:51 - skytrax_collector - INFO - [MH] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/3/
+2025-12-03 08:13:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/3/: 找到 28 个评论容器
+2025-12-03 08:13:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/3/: 成功解析 14 条评论
+2025-12-03 08:13:56 - skytrax_collector - INFO - [MH] 第 3 页采集到 14 条评论
+2025-12-03 08:13:58 - skytrax_collector - INFO - [MH] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/4/
+2025-12-03 08:14:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/4/: 找到 28 个评论容器
+2025-12-03 08:14:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/4/: 成功解析 14 条评论
+2025-12-03 08:14:02 - skytrax_collector - INFO - [MH] 第 4 页采集到 14 条评论
+2025-12-03 08:14:05 - skytrax_collector - INFO - [MH] 正在采集第 5 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/5/
+2025-12-03 08:14:09 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/5/: 找到 29 个评论容器
+2025-12-03 08:14:09 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/5/: 成功解析 14 条评论
+2025-12-03 08:14:09 - skytrax_collector - INFO - [MH] 第 5 页采集到 14 条评论
+2025-12-03 08:14:09 - skytrax_collector - INFO - [MH] 采集完成，共 70 条评论
+2025-12-03 08:14:09 - skytrax_collector - INFO - [MH] 采集到 70 条评论
+2025-12-03 08:14:13 - skytrax_collector - INFO - [6/7] 处理航空公司: UO
+2025-12-03 08:14:13 - skytrax_collector - INFO - 开始采集 UO 的评论数据（最多 4 页）
+2025-12-03 08:14:13 - skytrax_collector - INFO - [UO] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/hong-kong
+2025-12-03 08:14:16 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong: 找到 27 个评论容器
+2025-12-03 08:14:16 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong: 成功解析 14 条评论
+2025-12-03 08:14:16 - skytrax_collector - INFO - [UO] 第 1 页采集到 14 条评论
+2025-12-03 08:14:18 - skytrax_collector - INFO - [UO] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/hong-kong/page/2/
+2025-12-03 08:14:22 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/2/: 找到 27 个评论容器
+2025-12-03 08:14:22 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/2/: 成功解析 14 条评论
+2025-12-03 08:14:22 - skytrax_collector - INFO - [UO] 第 2 页采集到 14 条评论
+2025-12-03 08:14:25 - skytrax_collector - INFO - [UO] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/hong-kong/page/3/
+2025-12-03 08:14:28 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/3/: 找到 28 个评论容器
+2025-12-03 08:14:28 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/3/: 成功解析 14 条评论
+2025-12-03 08:14:28 - skytrax_collector - INFO - [UO] 第 3 页采集到 14 条评论
+2025-12-03 08:14:30 - skytrax_collector - INFO - [UO] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/hong-kong/page/4/
+2025-12-03 08:14:33 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/4/: 找到 30 个评论容器
+2025-12-03 08:14:33 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/4/: 成功解析 14 条评论
+2025-12-03 08:14:33 - skytrax_collector - INFO - [UO] 第 4 页采集到 14 条评论
+2025-12-03 08:14:33 - skytrax_collector - INFO - [UO] 采集完成，共 56 条评论
+2025-12-03 08:14:33 - skytrax_collector - INFO - [UO] 采集到 56 条评论
+2025-12-03 08:14:36 - skytrax_collector - INFO - [7/7] 处理航空公司: MM
+2025-12-03 08:14:36 - skytrax_collector - INFO - 开始采集 MM 的评论数据（最多 3 页）
+2025-12-03 08:14:36 - skytrax_collector - INFO - [MM] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/peach-aviation
+2025-12-03 08:14:41 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation: 找到 28 个评论容器
+2025-12-03 08:14:41 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation: 成功解析 14 条评论
+2025-12-03 08:14:41 - skytrax_collector - INFO - [MM] 第 1 页采集到 14 条评论
+2025-12-03 08:14:43 - skytrax_collector - INFO - [MM] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/
+2025-12-03 08:14:47 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/: 找到 27 个评论容器
+2025-12-03 08:14:47 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/: 成功解析 14 条评论
+2025-12-03 08:14:47 - skytrax_collector - INFO - [MM] 第 2 页采集到 14 条评论
+2025-12-03 08:14:49 - skytrax_collector - INFO - [MM] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/
+2025-12-03 08:14:52 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/: 找到 27 个评论容器
+2025-12-03 08:14:52 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/: 成功解析 14 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - [MM] 第 3 页采集到 14 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - [MM] 采集完成，共 42 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - [MM] 采集到 42 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - 去重前: 372 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - 去除 95 条重复评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - 去重后: 277 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - 筛选结果: 相关航线 47 条，其他 230 条
+2025-12-03 08:14:52 - skytrax_collector - INFO - 筛选后: 47 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - 采集完成！共 47 条评论
+2025-12-03 08:14:52 - skytrax_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\comfort_reviews_raw.csv
+2025-12-03 08:14:52 - skytrax_collector - INFO - 文件大小: 30436 字节
+2025-12-03 08:14:52 - skytrax_collector - INFO - 共 47 条记录
+2025-12-03 08:14:52 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:14:52 - skytrax_collector - INFO - 采集统计信息
+2025-12-03 08:14:52 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:14:52 - skytrax_collector - INFO - 总评论数: 47
+2025-12-03 08:14:52 - skytrax_collector - INFO - 
+各航空公司评论数量:
+2025-12-03 08:14:52 - skytrax_collector - INFO -   HX: 16 条
+2025-12-03 08:14:52 - skytrax_collector - INFO -   UO: 9 条
+2025-12-03 08:14:52 - skytrax_collector - INFO -   MM: 7 条
+2025-12-03 08:14:52 - skytrax_collector - INFO -   JL: 6 条
+2025-12-03 08:14:52 - skytrax_collector - INFO -   NH: 5 条
+2025-12-03 08:14:52 - skytrax_collector - INFO -   CX: 3 条
+2025-12-03 08:14:52 - skytrax_collector - INFO -   MH: 1 条
+2025-12-03 08:14:52 - skytrax_collector - INFO - 
+平均总体评分: 4.30
+2025-12-03 08:14:52 - skytrax_collector - INFO - 
+各航空公司平均评分:
+2025-12-03 08:14:52 - skytrax_collector - INFO -   CX: 3.33
+2025-12-03 08:14:52 - skytrax_collector - INFO -   HX: 4.12
+2025-12-03 08:14:52 - skytrax_collector - INFO -   JL: 4.67
+2025-12-03 08:14:52 - skytrax_collector - INFO -   MH: 9.00
+2025-12-03 08:14:52 - skytrax_collector - INFO -   MM: 2.57
+2025-12-03 08:14:52 - skytrax_collector - INFO -   NH: 7.80
+2025-12-03 08:14:52 - skytrax_collector - INFO -   UO: 3.56
+2025-12-03 08:14:52 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:14:52 - skytrax_collector - INFO - 采集任务完成！
+2025-12-03 08:25:31 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:25:31 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 08:25:31 - skytrax_collector - INFO - 目标日期范围：2025-09-01 至 2025-12-31
+2025-12-03 08:25:31 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:25:31 - skytrax_collector - INFO - 开始采集 7 家航空公司的评论数据
+2025-12-03 08:25:31 - skytrax_collector - INFO - [1/7] 处理航空公司: CX
+2025-12-03 08:25:32 - skytrax_collector - INFO - 开始采集 CX 的评论数据（目标日期：2025年9-12月，最多 20 页）
+2025-12-03 08:25:32 - skytrax_collector - INFO - [CX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways
+2025-12-03 08:25:36 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 找到 28 个评论容器
+2025-12-03 08:25:36 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 成功解析 11 条评论
+2025-12-03 08:25:36 - skytrax_collector - INFO - [CX] 第 1 页采集到 11 条目标日期评论（2025年9-12月）
+2025-12-03 08:25:39 - skytrax_collector - INFO - [CX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/
+2025-12-03 08:25:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 找到 28 个评论容器
+2025-12-03 08:25:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/2/: 成功解析 0 条评论
+2025-12-03 08:25:42 - skytrax_collector - WARNING - [CX] 第 2 页无评论数据
+2025-12-03 08:25:45 - skytrax_collector - INFO - [CX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/
+2025-12-03 08:25:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 找到 27 个评论容器
+2025-12-03 08:25:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/3/: 成功解析 0 条评论
+2025-12-03 08:25:48 - skytrax_collector - WARNING - [CX] 第 3 页无评论数据
+2025-12-03 08:25:51 - skytrax_collector - INFO - [CX] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/4/
+2025-12-03 08:25:54 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/4/: 找到 29 个评论容器
+2025-12-03 08:25:54 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways/page/4/: 成功解析 0 条评论
+2025-12-03 08:25:54 - skytrax_collector - WARNING - [CX] 第 4 页无评论数据
+2025-12-03 08:25:54 - skytrax_collector - INFO - [CX] 连续 3 页无数据，停止采集
+2025-12-03 08:25:54 - skytrax_collector - INFO - [CX] 采集完成，共 11 条目标日期范围内的评论
+2025-12-03 08:25:54 - skytrax_collector - INFO - [CX] 采集到 11 条评论
+2025-12-03 08:25:57 - skytrax_collector - INFO - [2/7] 处理航空公司: JL
+2025-12-03 08:25:58 - skytrax_collector - INFO - 开始采集 JL 的评论数据（目标日期：2025年9-12月，最多 20 页）
+2025-12-03 08:25:58 - skytrax_collector - INFO - [JL] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/japan-airlines
+2025-12-03 08:26:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 找到 13 个评论容器
+2025-12-03 08:26:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 成功解析 0 条评论
+2025-12-03 08:26:02 - skytrax_collector - WARNING - [JL] 第 1 页无评论数据
+2025-12-03 08:26:05 - skytrax_collector - INFO - [JL] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/
+2025-12-03 08:26:09 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 找到 30 个评论容器
+2025-12-03 08:26:09 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 成功解析 0 条评论
+2025-12-03 08:26:09 - skytrax_collector - WARNING - [JL] 第 2 页无评论数据
+2025-12-03 08:26:11 - skytrax_collector - INFO - [JL] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/
+2025-12-03 08:26:15 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/: 找到 27 个评论容器
+2025-12-03 08:26:15 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/: 成功解析 0 条评论
+2025-12-03 08:26:15 - skytrax_collector - WARNING - [JL] 第 3 页无评论数据
+2025-12-03 08:26:15 - skytrax_collector - INFO - [JL] 连续 3 页无数据，停止采集
+2025-12-03 08:26:15 - skytrax_collector - INFO - [JL] 采集完成，共 0 条目标日期范围内的评论
+2025-12-03 08:26:15 - skytrax_collector - WARNING - [JL] 未采集到评论
+2025-12-03 08:26:19 - skytrax_collector - INFO - [3/7] 处理航空公司: NH
+2025-12-03 08:26:19 - skytrax_collector - INFO - 开始采集 NH 的评论数据（目标日期：2025年9-12月，最多 20 页）
+2025-12-03 08:26:19 - skytrax_collector - INFO - [NH] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways
+2025-12-03 08:26:22 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways: 找到 28 个评论容器
+2025-12-03 08:26:22 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways: 成功解析 2 条评论
+2025-12-03 08:26:22 - skytrax_collector - INFO - [NH] 第 1 页采集到 2 条目标日期评论（2025年9-12月）
+2025-12-03 08:26:24 - skytrax_collector - INFO - [NH] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/
+2025-12-03 08:26:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/: 找到 29 个评论容器
+2025-12-03 08:26:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/: 成功解析 0 条评论
+2025-12-03 08:26:29 - skytrax_collector - WARNING - [NH] 第 2 页无评论数据
+2025-12-03 08:26:32 - skytrax_collector - INFO - [NH] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/
+2025-12-03 08:26:36 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/: 找到 28 个评论容器
+2025-12-03 08:26:36 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/: 成功解析 0 条评论
+2025-12-03 08:26:36 - skytrax_collector - WARNING - [NH] 第 3 页无评论数据
+2025-12-03 08:26:39 - skytrax_collector - INFO - [NH] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/4/
+2025-12-03 08:26:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/4/: 找到 27 个评论容器
+2025-12-03 08:26:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/4/: 成功解析 0 条评论
+2025-12-03 08:26:42 - skytrax_collector - WARNING - [NH] 第 4 页无评论数据
+2025-12-03 08:26:42 - skytrax_collector - INFO - [NH] 连续 3 页无数据，停止采集
+2025-12-03 08:26:42 - skytrax_collector - INFO - [NH] 采集完成，共 2 条目标日期范围内的评论
+2025-12-03 08:26:42 - skytrax_collector - INFO - [NH] 采集到 2 条评论
+2025-12-03 08:26:46 - skytrax_collector - INFO - [4/7] 处理航空公司: HX
+2025-12-03 08:26:47 - skytrax_collector - INFO - 开始采集 HX 的评论数据（目标日期：2025年9-12月，最多 20 页）
+2025-12-03 08:26:47 - skytrax_collector - INFO - [HX] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/hong-kong-airlines
+2025-12-03 08:26:51 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines: 找到 28 个评论容器
+2025-12-03 08:26:51 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines: 成功解析 0 条评论
+2025-12-03 08:26:51 - skytrax_collector - WARNING - [HX] 第 1 页无评论数据
+2025-12-03 08:26:54 - skytrax_collector - INFO - [HX] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/
+2025-12-03 08:26:58 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/: 找到 28 个评论容器
+2025-12-03 08:26:58 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/: 成功解析 0 条评论
+2025-12-03 08:26:58 - skytrax_collector - WARNING - [HX] 第 2 页无评论数据
+2025-12-03 08:27:00 - skytrax_collector - INFO - [HX] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/
+2025-12-03 08:27:04 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/: 找到 28 个评论容器
+2025-12-03 08:27:04 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/: 成功解析 0 条评论
+2025-12-03 08:27:04 - skytrax_collector - WARNING - [HX] 第 3 页无评论数据
+2025-12-03 08:27:04 - skytrax_collector - INFO - [HX] 连续 3 页无数据，停止采集
+2025-12-03 08:27:04 - skytrax_collector - INFO - [HX] 采集完成，共 0 条目标日期范围内的评论
+2025-12-03 08:27:04 - skytrax_collector - WARNING - [HX] 未采集到评论
+2025-12-03 08:27:09 - skytrax_collector - INFO - [5/7] 处理航空公司: MH
+2025-12-03 08:27:10 - skytrax_collector - INFO - 开始采集 MH 的评论数据（目标日期：2025年9-12月，最多 20 页）
+2025-12-03 08:27:10 - skytrax_collector - INFO - [MH] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines
+2025-12-03 08:27:14 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines: 找到 29 个评论容器
+2025-12-03 08:27:14 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines: 成功解析 11 条评论
+2025-12-03 08:27:14 - skytrax_collector - INFO - [MH] 第 1 页采集到 11 条目标日期评论（2025年9-12月）
+2025-12-03 08:27:17 - skytrax_collector - INFO - [MH] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/2/
+2025-12-03 08:27:21 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/2/: 找到 29 个评论容器
+2025-12-03 08:27:21 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/2/: 成功解析 6 条评论
+2025-12-03 08:27:21 - skytrax_collector - INFO - [MH] 第 2 页采集到 6 条目标日期评论（2025年9-12月）
+2025-12-03 08:27:24 - skytrax_collector - INFO - [MH] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/3/
+2025-12-03 08:27:27 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/3/: 找到 28 个评论容器
+2025-12-03 08:27:27 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/3/: 成功解析 0 条评论
+2025-12-03 08:27:27 - skytrax_collector - WARNING - [MH] 第 3 页无评论数据
+2025-12-03 08:27:29 - skytrax_collector - INFO - [MH] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/4/
+2025-12-03 08:27:33 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/4/: 找到 28 个评论容器
+2025-12-03 08:27:33 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/4/: 成功解析 0 条评论
+2025-12-03 08:27:33 - skytrax_collector - WARNING - [MH] 第 4 页无评论数据
+2025-12-03 08:27:36 - skytrax_collector - INFO - [MH] 正在采集第 5 页: https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/5/
+2025-12-03 08:27:40 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/5/: 找到 29 个评论容器
+2025-12-03 08:27:40 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines/page/5/: 成功解析 0 条评论
+2025-12-03 08:27:40 - skytrax_collector - WARNING - [MH] 第 5 页无评论数据
+2025-12-03 08:27:40 - skytrax_collector - INFO - [MH] 连续 3 页无数据，停止采集
+2025-12-03 08:27:40 - skytrax_collector - INFO - [MH] 采集完成，共 17 条目标日期范围内的评论
+2025-12-03 08:27:40 - skytrax_collector - INFO - [MH] 采集到 17 条评论
+2025-12-03 08:27:44 - skytrax_collector - INFO - [6/7] 处理航空公司: UO
+2025-12-03 08:27:44 - skytrax_collector - INFO - 开始采集 UO 的评论数据（目标日期：2025年9-12月，最多 20 页）
+2025-12-03 08:27:44 - skytrax_collector - INFO - [UO] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/hong-kong
+2025-12-03 08:27:49 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong: 找到 27 个评论容器
+2025-12-03 08:27:49 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong: 成功解析 3 条评论
+2025-12-03 08:27:49 - skytrax_collector - INFO - [UO] 第 1 页采集到 3 条目标日期评论（2025年9-12月）
+2025-12-03 08:27:51 - skytrax_collector - INFO - [UO] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/hong-kong/page/2/
+2025-12-03 08:27:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/2/: 找到 27 个评论容器
+2025-12-03 08:27:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/2/: 成功解析 0 条评论
+2025-12-03 08:27:56 - skytrax_collector - WARNING - [UO] 第 2 页无评论数据
+2025-12-03 08:27:58 - skytrax_collector - INFO - [UO] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/hong-kong/page/3/
+2025-12-03 08:28:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/3/: 找到 28 个评论容器
+2025-12-03 08:28:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/3/: 成功解析 0 条评论
+2025-12-03 08:28:02 - skytrax_collector - WARNING - [UO] 第 3 页无评论数据
+2025-12-03 08:28:04 - skytrax_collector - INFO - [UO] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/hong-kong/page/4/
+2025-12-03 08:28:08 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/4/: 找到 30 个评论容器
+2025-12-03 08:28:08 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/4/: 成功解析 0 条评论
+2025-12-03 08:28:08 - skytrax_collector - WARNING - [UO] 第 4 页无评论数据
+2025-12-03 08:28:08 - skytrax_collector - INFO - [UO] 连续 3 页无数据，停止采集
+2025-12-03 08:28:08 - skytrax_collector - INFO - [UO] 采集完成，共 3 条目标日期范围内的评论
+2025-12-03 08:28:08 - skytrax_collector - INFO - [UO] 采集到 3 条评论
+2025-12-03 08:28:12 - skytrax_collector - INFO - [7/7] 处理航空公司: MM
+2025-12-03 08:28:12 - skytrax_collector - INFO - 开始采集 MM 的评论数据（目标日期：2025年9-12月，最多 20 页）
+2025-12-03 08:28:12 - skytrax_collector - INFO - [MM] 正在采集第 1 页: https://www.airlinequality.com/airline-reviews/peach-aviation
+2025-12-03 08:28:15 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation: 找到 28 个评论容器
+2025-12-03 08:28:15 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation: 成功解析 3 条评论
+2025-12-03 08:28:15 - skytrax_collector - INFO - [MM] 第 1 页采集到 3 条目标日期评论（2025年9-12月）
+2025-12-03 08:28:18 - skytrax_collector - INFO - [MM] 正在采集第 2 页: https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/
+2025-12-03 08:28:23 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/: 找到 27 个评论容器
+2025-12-03 08:28:23 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/: 成功解析 0 条评论
+2025-12-03 08:28:23 - skytrax_collector - WARNING - [MM] 第 2 页无评论数据
+2025-12-03 08:28:25 - skytrax_collector - INFO - [MM] 正在采集第 3 页: https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/
+2025-12-03 08:28:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/: 找到 27 个评论容器
+2025-12-03 08:28:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/: 成功解析 0 条评论
+2025-12-03 08:28:29 - skytrax_collector - WARNING - [MM] 第 3 页无评论数据
+2025-12-03 08:28:32 - skytrax_collector - INFO - [MM] 正在采集第 4 页: https://www.airlinequality.com/airline-reviews/peach-aviation/page/4/
+2025-12-03 08:28:36 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/4/: 找到 27 个评论容器
+2025-12-03 08:28:36 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/4/: 成功解析 0 条评论
+2025-12-03 08:28:36 - skytrax_collector - WARNING - [MM] 第 4 页无评论数据
+2025-12-03 08:28:36 - skytrax_collector - INFO - [MM] 连续 3 页无数据，停止采集
+2025-12-03 08:28:36 - skytrax_collector - INFO - [MM] 采集完成，共 3 条目标日期范围内的评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - [MM] 采集到 3 条评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - 去重前: 36 条评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - 去除 6 条重复评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - 去重后: 30 条评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - 相关航线评论数量 (0) 少于10条，保留所有评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - 筛选后: 30 条评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - 采集完成！共 30 条评论
+2025-12-03 08:28:36 - skytrax_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\comfort_reviews_raw.csv
+2025-12-03 08:28:36 - skytrax_collector - INFO - 文件大小: 19704 字节
+2025-12-03 08:28:36 - skytrax_collector - INFO - 共 30 条记录
+2025-12-03 08:28:36 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:28:36 - skytrax_collector - INFO - 采集统计信息
+2025-12-03 08:28:36 - skytrax_collector - INFO - 目标日期范围：2025-09-01 至 2025-12-31
+2025-12-03 08:28:36 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:28:36 - skytrax_collector - INFO - 总评论数（2025年9-12月）: 30
+2025-12-03 08:28:36 - skytrax_collector - INFO - 
+各航空公司评论数量:
+2025-12-03 08:28:36 - skytrax_collector - INFO -   MH: 15 条
+2025-12-03 08:28:36 - skytrax_collector - INFO -   CX: 10 条
+2025-12-03 08:28:36 - skytrax_collector - INFO -   UO: 2 条
+2025-12-03 08:28:36 - skytrax_collector - INFO -   MM: 2 条
+2025-12-03 08:28:36 - skytrax_collector - INFO -   NH: 1 条
+2025-12-03 08:28:36 - skytrax_collector - INFO - 
+平均总体评分: 4.93
+2025-12-03 08:28:36 - skytrax_collector - INFO - 
+各航空公司平均评分:
+2025-12-03 08:28:36 - skytrax_collector - INFO -   CX: 4.70
+2025-12-03 08:28:36 - skytrax_collector - INFO -   MH: 5.67
+2025-12-03 08:28:36 - skytrax_collector - INFO -   MM: 1.50
+2025-12-03 08:28:36 - skytrax_collector - INFO -   NH: 1.00
+2025-12-03 08:28:36 - skytrax_collector - INFO -   UO: 6.00
+2025-12-03 08:28:36 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:28:36 - skytrax_collector - INFO - 采集任务完成！
+2025-12-03 08:33:30 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:33:30 - skytrax_collector - INFO - Skytrax航空公司评论数据采集器
+2025-12-03 08:33:30 - skytrax_collector - INFO - 目标日期范围：2025-09-01 至 2025-12-31
+2025-12-03 08:33:30 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:33:30 - skytrax_collector - INFO - 开始采集 7 家航空公司的评论数据
+2025-12-03 08:33:30 - skytrax_collector - INFO - [1/7] 处理航空公司: CX
+2025-12-03 08:33:31 - skytrax_collector - INFO - 开始采集 CX 的评论数据（目标日期：2025年9-12月，目标数量：10条，最多 20 页）
+2025-12-03 08:33:31 - skytrax_collector - INFO - [CX] 正在采集第 1 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/cathay-pacific-airways
+2025-12-03 08:33:34 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 找到 28 个评论容器
+2025-12-03 08:33:34 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/cathay-pacific-airways: 成功解析 14 条评论
+2025-12-03 08:33:34 - skytrax_collector - INFO - [CX] 第 1 页采集到 11 条目标日期评论（总 14 条）
+2025-12-03 08:33:34 - skytrax_collector - INFO - [CX] 已采集到 11 条目标日期评论，达到目标数量
+2025-12-03 08:33:34 - skytrax_collector - INFO - [CX] 目标日期范围内有 11 条评论，已足够，返回最新的 10 条
+2025-12-03 08:33:34 - skytrax_collector - INFO - [CX] 采集完成，最终返回 10 条评论
+2025-12-03 08:33:34 - skytrax_collector - INFO - [CX] 采集到 10 条评论
+2025-12-03 08:33:39 - skytrax_collector - INFO - [2/7] 处理航空公司: JL
+2025-12-03 08:33:39 - skytrax_collector - INFO - 开始采集 JL 的评论数据（目标日期：2025年9-12月，目标数量：10条，最多 20 页）
+2025-12-03 08:33:39 - skytrax_collector - INFO - [JL] 正在采集第 1 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/japan-airlines
+2025-12-03 08:33:43 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 找到 13 个评论容器
+2025-12-03 08:33:43 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines: 成功解析 8 条评论
+2025-12-03 08:33:43 - skytrax_collector - INFO - [JL] 第 1 页无目标日期范围内的评论（总 8 条）
+2025-12-03 08:33:45 - skytrax_collector - INFO - [JL] 正在采集第 2 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/
+2025-12-03 08:33:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 找到 30 个评论容器
+2025-12-03 08:33:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/2/: 成功解析 14 条评论
+2025-12-03 08:33:48 - skytrax_collector - INFO - [JL] 第 2 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:33:50 - skytrax_collector - INFO - [JL] 正在采集第 3 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/
+2025-12-03 08:33:53 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/: 找到 27 个评论容器
+2025-12-03 08:33:53 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/3/: 成功解析 14 条评论
+2025-12-03 08:33:53 - skytrax_collector - INFO - [JL] 第 3 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:33:56 - skytrax_collector - INFO - [JL] 正在采集第 4 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/japan-airlines/page/4/
+2025-12-03 08:34:00 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/4/: 找到 28 个评论容器
+2025-12-03 08:34:00 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/4/: 成功解析 14 条评论
+2025-12-03 08:34:00 - skytrax_collector - INFO - [JL] 第 4 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:03 - skytrax_collector - INFO - [JL] 正在采集第 5 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/japan-airlines/page/5/
+2025-12-03 08:34:07 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/5/: 找到 28 个评论容器
+2025-12-03 08:34:07 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/japan-airlines/page/5/: 成功解析 14 条评论
+2025-12-03 08:34:07 - skytrax_collector - INFO - [JL] 第 5 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:07 - skytrax_collector - INFO - [JL] 连续 5 页无目标日期评论
+2025-12-03 08:34:07 - skytrax_collector - WARNING - [JL] 目标日期范围内完全没有评论，取最近的 10 条评论
+2025-12-03 08:34:07 - skytrax_collector - INFO - [JL] 已选择最近的 10 条评论
+2025-12-03 08:34:07 - skytrax_collector - INFO - [JL] 采集完成，最终返回 10 条评论
+2025-12-03 08:34:07 - skytrax_collector - INFO - [JL] 采集到 10 条评论
+2025-12-03 08:34:11 - skytrax_collector - INFO - [3/7] 处理航空公司: NH
+2025-12-03 08:34:11 - skytrax_collector - INFO - 开始采集 NH 的评论数据（目标日期：2025年9-12月，目标数量：10条，最多 20 页）
+2025-12-03 08:34:11 - skytrax_collector - INFO - [NH] 正在采集第 1 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways
+2025-12-03 08:34:16 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways: 找到 28 个评论容器
+2025-12-03 08:34:16 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways: 成功解析 14 条评论
+2025-12-03 08:34:16 - skytrax_collector - INFO - [NH] 第 1 页采集到 2 条目标日期评论（总 14 条）
+2025-12-03 08:34:18 - skytrax_collector - INFO - [NH] 正在采集第 2 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/
+2025-12-03 08:34:21 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/: 找到 29 个评论容器
+2025-12-03 08:34:22 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/2/: 成功解析 14 条评论
+2025-12-03 08:34:22 - skytrax_collector - INFO - [NH] 第 2 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:24 - skytrax_collector - INFO - [NH] 正在采集第 3 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/
+2025-12-03 08:34:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/: 找到 28 个评论容器
+2025-12-03 08:34:29 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/3/: 成功解析 14 条评论
+2025-12-03 08:34:29 - skytrax_collector - INFO - [NH] 第 3 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:31 - skytrax_collector - INFO - [NH] 正在采集第 4 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/4/
+2025-12-03 08:34:35 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/4/: 找到 27 个评论容器
+2025-12-03 08:34:36 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/4/: 成功解析 14 条评论
+2025-12-03 08:34:36 - skytrax_collector - INFO - [NH] 第 4 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:38 - skytrax_collector - INFO - [NH] 正在采集第 5 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/5/
+2025-12-03 08:34:43 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/5/: 找到 28 个评论容器
+2025-12-03 08:34:43 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/5/: 成功解析 14 条评论
+2025-12-03 08:34:43 - skytrax_collector - INFO - [NH] 第 5 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:45 - skytrax_collector - INFO - [NH] 正在采集第 6 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/6/
+2025-12-03 08:34:50 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/6/: 找到 27 个评论容器
+2025-12-03 08:34:50 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/ana-all-nippon-airways/page/6/: 成功解析 14 条评论
+2025-12-03 08:34:50 - skytrax_collector - INFO - [NH] 第 6 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:50 - skytrax_collector - INFO - [NH] 连续 5 页无目标日期评论
+2025-12-03 08:34:50 - skytrax_collector - INFO - [NH] 目标日期范围内有 2 条评论，不足 10 条，开始补充
+2025-12-03 08:34:50 - skytrax_collector - INFO - [NH] 已补充到 10 条评论（目标日期内 2 条，补充 8 条）
+2025-12-03 08:34:50 - skytrax_collector - INFO - [NH] 采集完成，最终返回 10 条评论
+2025-12-03 08:34:50 - skytrax_collector - INFO - [NH] 采集到 10 条评论
+2025-12-03 08:34:53 - skytrax_collector - INFO - [4/7] 处理航空公司: HX
+2025-12-03 08:34:54 - skytrax_collector - INFO - 开始采集 HX 的评论数据（目标日期：2025年9-12月，目标数量：10条，最多 20 页）
+2025-12-03 08:34:54 - skytrax_collector - INFO - [HX] 正在采集第 1 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong-airlines
+2025-12-03 08:34:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines: 找到 28 个评论容器
+2025-12-03 08:34:56 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines: 成功解析 14 条评论
+2025-12-03 08:34:56 - skytrax_collector - INFO - [HX] 第 1 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:34:59 - skytrax_collector - INFO - [HX] 正在采集第 2 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/
+2025-12-03 08:35:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/: 找到 28 个评论容器
+2025-12-03 08:35:02 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/2/: 成功解析 14 条评论
+2025-12-03 08:35:02 - skytrax_collector - INFO - [HX] 第 2 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:35:05 - skytrax_collector - INFO - [HX] 正在采集第 3 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/
+2025-12-03 08:35:08 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/: 找到 28 个评论容器
+2025-12-03 08:35:08 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/3/: 成功解析 14 条评论
+2025-12-03 08:35:08 - skytrax_collector - INFO - [HX] 第 3 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:35:10 - skytrax_collector - INFO - [HX] 正在采集第 4 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/4/
+2025-12-03 08:35:15 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/4/: 找到 28 个评论容器
+2025-12-03 08:35:15 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/4/: 成功解析 14 条评论
+2025-12-03 08:35:15 - skytrax_collector - INFO - [HX] 第 4 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:35:18 - skytrax_collector - INFO - [HX] 正在采集第 5 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/5/
+2025-12-03 08:35:22 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/5/: 找到 27 个评论容器
+2025-12-03 08:35:22 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong-airlines/page/5/: 成功解析 14 条评论
+2025-12-03 08:35:22 - skytrax_collector - INFO - [HX] 第 5 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:35:22 - skytrax_collector - INFO - [HX] 连续 5 页无目标日期评论
+2025-12-03 08:35:22 - skytrax_collector - WARNING - [HX] 目标日期范围内完全没有评论，取最近的 10 条评论
+2025-12-03 08:35:22 - skytrax_collector - INFO - [HX] 已选择最近的 10 条评论
+2025-12-03 08:35:22 - skytrax_collector - INFO - [HX] 采集完成，最终返回 10 条评论
+2025-12-03 08:35:22 - skytrax_collector - INFO - [HX] 采集到 10 条评论
+2025-12-03 08:35:27 - skytrax_collector - INFO - [5/7] 处理航空公司: MH
+2025-12-03 08:35:27 - skytrax_collector - INFO - 开始采集 MH 的评论数据（目标日期：2025年9-12月，目标数量：10条，最多 20 页）
+2025-12-03 08:35:27 - skytrax_collector - INFO - [MH] 正在采集第 1 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/malaysia-airlines
+2025-12-03 08:35:30 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines: 找到 29 个评论容器
+2025-12-03 08:35:31 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/malaysia-airlines: 成功解析 14 条评论
+2025-12-03 08:35:31 - skytrax_collector - INFO - [MH] 第 1 页采集到 11 条目标日期评论（总 14 条）
+2025-12-03 08:35:31 - skytrax_collector - INFO - [MH] 已采集到 11 条目标日期评论，达到目标数量
+2025-12-03 08:35:31 - skytrax_collector - INFO - [MH] 目标日期范围内有 11 条评论，已足够，返回最新的 10 条
+2025-12-03 08:35:31 - skytrax_collector - INFO - [MH] 采集完成，最终返回 10 条评论
+2025-12-03 08:35:31 - skytrax_collector - INFO - [MH] 采集到 10 条评论
+2025-12-03 08:35:35 - skytrax_collector - INFO - [6/7] 处理航空公司: UO
+2025-12-03 08:35:36 - skytrax_collector - INFO - 开始采集 UO 的评论数据（目标日期：2025年9-12月，目标数量：10条，最多 20 页）
+2025-12-03 08:35:36 - skytrax_collector - INFO - [UO] 正在采集第 1 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong
+2025-12-03 08:35:40 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong: 找到 27 个评论容器
+2025-12-03 08:35:40 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong: 成功解析 14 条评论
+2025-12-03 08:35:40 - skytrax_collector - INFO - [UO] 第 1 页采集到 3 条目标日期评论（总 14 条）
+2025-12-03 08:35:43 - skytrax_collector - INFO - [UO] 正在采集第 2 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong/page/2/
+2025-12-03 08:35:47 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/2/: 找到 27 个评论容器
+2025-12-03 08:35:47 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/2/: 成功解析 14 条评论
+2025-12-03 08:35:47 - skytrax_collector - INFO - [UO] 第 2 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:35:49 - skytrax_collector - INFO - [UO] 正在采集第 3 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong/page/3/
+2025-12-03 08:35:52 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/3/: 找到 28 个评论容器
+2025-12-03 08:35:53 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/3/: 成功解析 14 条评论
+2025-12-03 08:35:53 - skytrax_collector - INFO - [UO] 第 3 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:35:55 - skytrax_collector - INFO - [UO] 正在采集第 4 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong/page/4/
+2025-12-03 08:35:59 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/4/: 找到 30 个评论容器
+2025-12-03 08:35:59 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/4/: 成功解析 14 条评论
+2025-12-03 08:35:59 - skytrax_collector - INFO - [UO] 第 4 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:01 - skytrax_collector - INFO - [UO] 正在采集第 5 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong/page/5/
+2025-12-03 08:36:05 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/5/: 找到 27 个评论容器
+2025-12-03 08:36:05 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/5/: 成功解析 14 条评论
+2025-12-03 08:36:05 - skytrax_collector - INFO - [UO] 第 5 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:07 - skytrax_collector - INFO - [UO] 正在采集第 6 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/hong-kong/page/6/
+2025-12-03 08:36:12 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/6/: 找到 27 个评论容器
+2025-12-03 08:36:12 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/hong-kong/page/6/: 成功解析 14 条评论
+2025-12-03 08:36:12 - skytrax_collector - INFO - [UO] 第 6 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:12 - skytrax_collector - INFO - [UO] 连续 5 页无目标日期评论
+2025-12-03 08:36:12 - skytrax_collector - INFO - [UO] 目标日期范围内有 3 条评论，不足 10 条，开始补充
+2025-12-03 08:36:12 - skytrax_collector - INFO - [UO] 已补充到 10 条评论（目标日期内 3 条，补充 7 条）
+2025-12-03 08:36:12 - skytrax_collector - INFO - [UO] 采集完成，最终返回 10 条评论
+2025-12-03 08:36:12 - skytrax_collector - INFO - [UO] 采集到 10 条评论
+2025-12-03 08:36:16 - skytrax_collector - INFO - [7/7] 处理航空公司: MM
+2025-12-03 08:36:16 - skytrax_collector - INFO - 开始采集 MM 的评论数据（目标日期：2025年9-12月，目标数量：10条，最多 20 页）
+2025-12-03 08:36:16 - skytrax_collector - INFO - [MM] 正在采集第 1 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/peach-aviation
+2025-12-03 08:36:19 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation: 找到 28 个评论容器
+2025-12-03 08:36:20 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation: 成功解析 14 条评论
+2025-12-03 08:36:20 - skytrax_collector - INFO - [MM] 第 1 页采集到 3 条目标日期评论（总 14 条）
+2025-12-03 08:36:22 - skytrax_collector - INFO - [MM] 正在采集第 2 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/
+2025-12-03 08:36:27 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/: 找到 27 个评论容器
+2025-12-03 08:36:27 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/2/: 成功解析 14 条评论
+2025-12-03 08:36:27 - skytrax_collector - INFO - [MM] 第 2 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:30 - skytrax_collector - INFO - [MM] 正在采集第 3 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/
+2025-12-03 08:36:35 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/: 找到 27 个评论容器
+2025-12-03 08:36:35 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/3/: 成功解析 14 条评论
+2025-12-03 08:36:35 - skytrax_collector - INFO - [MM] 第 3 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:38 - skytrax_collector - INFO - [MM] 正在采集第 4 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/peach-aviation/page/4/
+2025-12-03 08:36:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/4/: 找到 27 个评论容器
+2025-12-03 08:36:42 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/4/: 成功解析 14 条评论
+2025-12-03 08:36:42 - skytrax_collector - INFO - [MM] 第 4 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:44 - skytrax_collector - INFO - [MM] 正在采集第 5 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/peach-aviation/page/5/
+2025-12-03 08:36:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/5/: 找到 27 个评论容器
+2025-12-03 08:36:48 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/5/: 成功解析 14 条评论
+2025-12-03 08:36:48 - skytrax_collector - INFO - [MM] 第 5 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:50 - skytrax_collector - INFO - [MM] 正在采集第 6 页（目标日期筛选）: https://www.airlinequality.com/airline-reviews/peach-aviation/page/6/
+2025-12-03 08:36:54 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/6/: 找到 27 个评论容器
+2025-12-03 08:36:54 - skytrax_collector - INFO - 页面 https://www.airlinequality.com/airline-reviews/peach-aviation/page/6/: 成功解析 14 条评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - [MM] 第 6 页无目标日期范围内的评论（总 14 条）
+2025-12-03 08:36:54 - skytrax_collector - INFO - [MM] 连续 5 页无目标日期评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - [MM] 目标日期范围内有 3 条评论，不足 10 条，开始补充
+2025-12-03 08:36:54 - skytrax_collector - INFO - [MM] 已补充到 10 条评论（目标日期内 3 条，补充 7 条）
+2025-12-03 08:36:54 - skytrax_collector - INFO - [MM] 采集完成，最终返回 10 条评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - [MM] 采集到 10 条评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - 去重前: 70 条评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - 去除 8 条重复评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - 去重后: 62 条评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - 相关航线评论数量 (5) 少于10条，保留所有评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - 筛选后: 62 条评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - 采集完成！共 62 条评论
+2025-12-03 08:36:54 - skytrax_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\comfort_reviews_raw.csv
+2025-12-03 08:36:54 - skytrax_collector - INFO - 文件大小: 40028 字节
+2025-12-03 08:36:54 - skytrax_collector - INFO - 共 62 条记录
+2025-12-03 08:36:54 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:36:54 - skytrax_collector - INFO - 采集统计信息
+2025-12-03 08:36:54 - skytrax_collector - INFO - 目标日期范围：2025-09-01 至 2025-12-31
+2025-12-03 08:36:54 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:36:54 - skytrax_collector - INFO - 总评论数（2025年9-12月）: 62
+2025-12-03 08:36:54 - skytrax_collector - INFO - 
+各航空公司评论数量:
+2025-12-03 08:36:54 - skytrax_collector - INFO -   CX: 9 条
+2025-12-03 08:36:54 - skytrax_collector - INFO -   NH: 9 条
+2025-12-03 08:36:54 - skytrax_collector - INFO -   HX: 9 条
+2025-12-03 08:36:54 - skytrax_collector - INFO -   MH: 9 条
+2025-12-03 08:36:54 - skytrax_collector - INFO -   UO: 9 条
+2025-12-03 08:36:54 - skytrax_collector - INFO -   MM: 9 条
+2025-12-03 08:36:54 - skytrax_collector - INFO -   JL: 8 条
+2025-12-03 08:36:54 - skytrax_collector - INFO - 
+平均总体评分: 5.00
+2025-12-03 08:36:54 - skytrax_collector - INFO - 
+各航空公司平均评分:
+2025-12-03 08:36:54 - skytrax_collector - INFO -   CX: 4.89
+2025-12-03 08:36:54 - skytrax_collector - INFO -   HX: 4.33
+2025-12-03 08:36:54 - skytrax_collector - INFO -   JL: 6.50
+2025-12-03 08:36:54 - skytrax_collector - INFO -   MH: 6.00
+2025-12-03 08:36:54 - skytrax_collector - INFO -   MM: 2.89
+2025-12-03 08:36:54 - skytrax_collector - INFO -   NH: 6.67
+2025-12-03 08:36:54 - skytrax_collector - INFO -   UO: 3.89
+2025-12-03 08:36:54 - skytrax_collector - INFO - ============================================================
+2025-12-03 08:36:54 - skytrax_collector - INFO - 采集任务完成！

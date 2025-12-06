@@ -1,0 +1,8 @@
+﻿airline_code,airline_name_en,airline_name_zh,airline_type
+CX,Cathay Pacific,国泰航空,full_service
+JL,Japan Airlines,日本航空,full_service
+NH,All Nippon Airways,全日空,full_service
+HX,Hong Kong Airlines,香港航空,full_service
+MH,Malaysia Airlines,马来西亚航空,full_service
+UO,HK Express,香港快运,low_cost
+MM,Peach Aviation,乐桃航空,low_cost

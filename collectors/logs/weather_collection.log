@@ -1,0 +1,391 @@
+2025-12-03 03:14:59 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:14:59 - openmeteo_collector - INFO - 机场天气数据采集器 (Open-Meteo)
+2025-12-03 03:14:59 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:14:59 - openmeteo_collector - INFO - 开始采集 2025 年夏季（6-9月）天气数据
+2025-12-03 03:14:59 - openmeteo_collector - INFO - 日期范围: 2025-06-01 至 2025-09-30
+2025-12-03 03:14:59 - openmeteo_collector - INFO - 机场数量: 7
+2025-12-03 03:14:59 - openmeteo_collector - INFO - [1/7] 正在采集 HKG (Hong Kong International) 的天气数据
+2025-12-03 03:14:59 - openmeteo_collector - INFO - 正在获取 HKG (Hong Kong International) 的历史天气数据: 2025-06-01 至 2025-09-30
+2025-12-03 03:15:20 - openmeteo_collector - WARNING - 用户中断采集
+2025-12-03 03:25:40 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:25:40 - openmeteo_collector - INFO - 机场天气数据采集器 (Open-Meteo)
+2025-12-03 03:25:40 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:25:40 - openmeteo_collector - INFO - 开始采集历史天气数据
+2025-12-03 03:25:40 - openmeteo_collector - INFO - 日期范围: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:40 - openmeteo_collector - INFO - 机场数量: 7
+2025-12-03 03:25:40 - openmeteo_collector - INFO - [1/7] 正在采集 HKG (Hong Kong International) 的天气数据
+2025-12-03 03:25:40 - openmeteo_collector - INFO - 正在获取 HKG (Hong Kong International) 的历史天气数据: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:41 - openmeteo_collector - ERROR - HKG: HTTP 400 - {"error":true,"reason":"Parameter 'end_date' is out of allowed range from 1940-01-01 to 2025-12-02"}
+2025-12-03 03:25:41 - openmeteo_collector - WARNING - HKG: 未获取到数据
+2025-12-03 03:25:41 - openmeteo_collector - INFO - [2/7] 正在采集 NRT (Tokyo Narita) 的天气数据
+2025-12-03 03:25:41 - openmeteo_collector - INFO - 正在获取 NRT (Tokyo Narita) 的历史天气数据: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:42 - openmeteo_collector - ERROR - NRT: HTTP 400 - {"error":true,"reason":"Parameter 'end_date' is out of allowed range from 1940-01-01 to 2025-12-02"}
+2025-12-03 03:25:42 - openmeteo_collector - WARNING - NRT: 未获取到数据
+2025-12-03 03:25:42 - openmeteo_collector - INFO - [3/7] 正在采集 HND (Tokyo Haneda) 的天气数据
+2025-12-03 03:25:42 - openmeteo_collector - INFO - 正在获取 HND (Tokyo Haneda) 的历史天气数据: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:43 - openmeteo_collector - ERROR - HND: HTTP 400 - {"error":true,"reason":"Parameter 'end_date' is out of allowed range from 1940-01-01 to 2025-12-02"}
+2025-12-03 03:25:43 - openmeteo_collector - WARNING - HND: 未获取到数据
+2025-12-03 03:25:43 - openmeteo_collector - INFO - [4/7] 正在采集 KIX (Osaka Kansai) 的天气数据
+2025-12-03 03:25:43 - openmeteo_collector - INFO - 正在获取 KIX (Osaka Kansai) 的历史天气数据: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:43 - openmeteo_collector - ERROR - KIX: HTTP 400 - {"error":true,"reason":"Parameter 'end_date' is out of allowed range from 1940-01-01 to 2025-12-02"}
+2025-12-03 03:25:43 - openmeteo_collector - WARNING - KIX: 未获取到数据
+2025-12-03 03:25:44 - openmeteo_collector - INFO - [5/7] 正在采集 CTS (Sapporo New Chitose) 的天气数据
+2025-12-03 03:25:44 - openmeteo_collector - INFO - 正在获取 CTS (Sapporo New Chitose) 的历史天气数据: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:44 - openmeteo_collector - ERROR - CTS: HTTP 400 - {"error":true,"reason":"Parameter 'end_date' is out of allowed range from 1940-01-01 to 2025-12-02"}
+2025-12-03 03:25:44 - openmeteo_collector - WARNING - CTS: 未获取到数据
+2025-12-03 03:25:45 - openmeteo_collector - INFO - [6/7] 正在采集 OKA (Okinawa Naha) 的天气数据
+2025-12-03 03:25:45 - openmeteo_collector - INFO - 正在获取 OKA (Okinawa Naha) 的历史天气数据: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:45 - openmeteo_collector - ERROR - OKA: HTTP 400 - {"reason":"Parameter 'end_date' is out of allowed range from 1940-01-01 to 2025-12-02","error":true}
+2025-12-03 03:25:45 - openmeteo_collector - WARNING - OKA: 未获取到数据
+2025-12-03 03:25:45 - openmeteo_collector - INFO - [7/7] 正在采集 FUK (Fukuoka) 的天气数据
+2025-12-03 03:25:45 - openmeteo_collector - INFO - 正在获取 FUK (Fukuoka) 的历史天气数据: 2025-09-03 至 2025-12-03
+2025-12-03 03:25:46 - openmeteo_collector - ERROR - FUK: HTTP 400 - {"error":true,"reason":"Parameter 'end_date' is out of allowed range from 1940-01-01 to 2025-12-02"}
+2025-12-03 03:25:46 - openmeteo_collector - WARNING - FUK: 未获取到数据
+2025-12-03 03:25:46 - openmeteo_collector - WARNING - 未采集到任何数据
+2025-12-03 03:25:46 - openmeteo_collector - WARNING - 未采集到任何数据，程序退出
+2025-12-03 03:37:03 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:37:03 - openmeteo_collector - INFO - 机场天气数据采集器 (Open-Meteo)
+2025-12-03 03:37:03 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:37:03 - openmeteo_collector - INFO - 历史API URL: https://archive-api.open-meteo.com/v1/archive
+2025-12-03 03:37:03 - openmeteo_collector - INFO - 预报API URL: https://api.open-meteo.com/v1/forecast
+2025-12-03 03:37:03 - openmeteo_collector - INFO - 开始采集历史天气数据
+2025-12-03 03:37:03 - openmeteo_collector - INFO - 日期范围: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:03 - openmeteo_collector - INFO - 机场数量: 7
+2025-12-03 03:37:03 - openmeteo_collector - INFO - [1/7] 正在采集 HKG (Hong Kong International) 的天气数据
+2025-12-03 03:37:03 - openmeteo_collector - INFO - 正在获取 HKG (Hong Kong International) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:05 - openmeteo_collector - INFO - HKG: 成功获取 2184 条小时级数据
+2025-12-03 03:37:05 - openmeteo_collector - INFO - HKG: 已采集 2184 条数据，平均风险评分: 2.27
+2025-12-03 03:37:05 - openmeteo_collector - INFO - [2/7] 正在采集 NRT (Tokyo Narita) 的天气数据
+2025-12-03 03:37:05 - openmeteo_collector - INFO - 正在获取 NRT (Tokyo Narita) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:06 - openmeteo_collector - INFO - NRT: 成功获取 2184 条小时级数据
+2025-12-03 03:37:06 - openmeteo_collector - INFO - NRT: 已采集 2184 条数据，平均风险评分: 2.46
+2025-12-03 03:37:06 - openmeteo_collector - INFO - [3/7] 正在采集 HND (Tokyo Haneda) 的天气数据
+2025-12-03 03:37:06 - openmeteo_collector - INFO - 正在获取 HND (Tokyo Haneda) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:07 - openmeteo_collector - INFO - HND: 成功获取 2184 条小时级数据
+2025-12-03 03:37:07 - openmeteo_collector - INFO - HND: 已采集 2184 条数据，平均风险评分: 2.61
+2025-12-03 03:37:08 - openmeteo_collector - INFO - [4/7] 正在采集 KIX (Osaka Kansai) 的天气数据
+2025-12-03 03:37:08 - openmeteo_collector - INFO - 正在获取 KIX (Osaka Kansai) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:08 - openmeteo_collector - INFO - KIX: 成功获取 2184 条小时级数据
+2025-12-03 03:37:08 - openmeteo_collector - INFO - KIX: 已采集 2184 条数据，平均风险评分: 2.34
+2025-12-03 03:37:09 - openmeteo_collector - INFO - [5/7] 正在采集 CTS (Sapporo New Chitose) 的天气数据
+2025-12-03 03:37:09 - openmeteo_collector - INFO - 正在获取 CTS (Sapporo New Chitose) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:10 - openmeteo_collector - INFO - CTS: 成功获取 2184 条小时级数据
+2025-12-03 03:37:10 - openmeteo_collector - INFO - CTS: 已采集 2184 条数据，平均风险评分: 2.46
+2025-12-03 03:37:10 - openmeteo_collector - INFO - [6/7] 正在采集 OKA (Okinawa Naha) 的天气数据
+2025-12-03 03:37:10 - openmeteo_collector - INFO - 正在获取 OKA (Okinawa Naha) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:11 - openmeteo_collector - INFO - OKA: 成功获取 2184 条小时级数据
+2025-12-03 03:37:11 - openmeteo_collector - INFO - OKA: 已采集 2184 条数据，平均风险评分: 2.82
+2025-12-03 03:37:12 - openmeteo_collector - INFO - [7/7] 正在采集 FUK (Fukuoka) 的天气数据
+2025-12-03 03:37:12 - openmeteo_collector - INFO - 正在获取 FUK (Fukuoka) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 03:37:12 - openmeteo_collector - INFO - FUK: 成功获取 2184 条小时级数据
+2025-12-03 03:37:12 - openmeteo_collector - INFO - FUK: 已采集 2184 条数据，平均风险评分: 2.30
+2025-12-03 03:37:12 - openmeteo_collector - INFO - 采集完成！共采集 15288 条小时级数据
+2025-12-03 03:37:12 - openmeteo_collector - INFO - 正在聚合日统计数据...
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 日聚合完成，共 637 条记录
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 小时级数据已保存到: D:\hkg_flight_safety_analysis\data\raw\weather_hourly_raw.csv
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 文件大小: 1229383 字节，共 15288 条记录
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 日聚合数据已保存到: D:\hkg_flight_safety_analysis\data\raw\weather_daily_raw.csv
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 文件大小: 44428 字节，共 637 条记录
+2025-12-03 03:37:13 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 天气数据采集概况
+2025-12-03 03:37:13 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 总记录数（小时级）: 15288
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 总记录数（日级）: 637
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 机场数量: 7
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 日期范围: 2025-09-03 00:00:00 至 2025-12-02 23:00:00
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+各机场天气概况:
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+  CTS (Sapporo New Chitose):
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均气温: 10.6°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最高气温: 26.9°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低气温: -5.2°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     总降水量: 449.1mm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风速: 10.3km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最大阵风: 88.9km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风险评分: 2.46
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险1: 388 小时 (17.8%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险2: 679 小时 (31.1%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险3: 871 小时 (39.9%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险4: 212 小时 (9.7%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险5: 34 小时 (1.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+  FUK (Fukuoka):
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均气温: 20.4°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最高气温: 35.4°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低气温: 5.2°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     总降水量: 365.9mm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风速: 7.3km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最大阵风: 60.1km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风险评分: 2.30
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险1: 441 小时 (20.2%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险2: 778 小时 (35.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险3: 826 小时 (37.8%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险4: 138 小时 (6.3%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险5: 1 小时 (0.0%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+  HKG (Hong Kong International):
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均气温: 25.2°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最高气温: 32.0°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低气温: 13.1°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     总降水量: 410.3mm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风速: 13.1km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最大阵风: 89.3km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风险评分: 2.27
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险1: 471 小时 (21.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险2: 778 小时 (35.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险3: 818 小时 (37.5%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险4: 101 小时 (4.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险5: 16 小时 (0.7%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+  HND (Tokyo Haneda):
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均气温: 18.9°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最高气温: 34.3°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低气温: 5.9°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     总降水量: 392.1mm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风速: 10.0km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最大阵风: 73.4km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风险评分: 2.61
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险1: 257 小时 (11.8%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险2: 515 小时 (23.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险3: 1246 小时 (57.1%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险4: 158 小时 (7.2%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险5: 8 小时 (0.4%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+  KIX (Osaka Kansai):
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均气温: 19.7°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最高气温: 34.3°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低气温: 5.8°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     总降水量: 475.6mm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风速: 7.9km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最大阵风: 68.4km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风险评分: 2.34
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险1: 389 小时 (17.8%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险2: 795 小时 (36.4%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险3: 873 小时 (40.0%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险4: 124 小时 (5.7%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险5: 3 小时 (0.1%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+  NRT (Tokyo Narita):
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均气温: 18.1°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最高气温: 33.9°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低气温: 3.0°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     总降水量: 370.6mm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风速: 10.4km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最大阵风: 76.7km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风险评分: 2.46
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险1: 355 小时 (16.3%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险2: 664 小时 (30.4%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险3: 988 小时 (45.2%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险4: 163 小时 (7.5%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险5: 14 小时 (0.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 
+  OKA (Okinawa Naha):
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均气温: 26.6°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最高气温: 33.7°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低气温: 17.7°C
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     总降水量: 266.2mm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风速: 14.0km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最大阵风: 72.0km/h
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     平均风险评分: 2.82
+2025-12-03 03:37:13 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险1: 257 小时 (11.8%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险2: 255 小时 (11.7%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险3: 1309 小时 (59.9%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险4: 350 小时 (16.0%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO -       风险5: 13 小时 (0.6%)
+2025-12-03 03:37:13 - openmeteo_collector - INFO - ============================================================
+2025-12-03 03:37:13 - openmeteo_collector - INFO - 采集任务完成！
+2025-12-03 08:17:04 - openmeteo_collector - INFO - ============================================================
+2025-12-03 08:17:04 - openmeteo_collector - INFO - 机场天气数据采集器 (Open-Meteo)
+2025-12-03 08:17:04 - openmeteo_collector - INFO - ============================================================
+2025-12-03 08:17:04 - openmeteo_collector - INFO - 历史API URL: https://archive-api.open-meteo.com/v1/archive
+2025-12-03 08:17:04 - openmeteo_collector - INFO - 预报API URL: https://api.open-meteo.com/v1/forecast
+2025-12-03 08:17:04 - openmeteo_collector - INFO - 开始采集历史天气数据
+2025-12-03 08:17:04 - openmeteo_collector - INFO - 日期范围: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:04 - openmeteo_collector - INFO - 机场数量: 7
+2025-12-03 08:17:04 - openmeteo_collector - INFO - [1/7] 正在采集 HKG (Hong Kong International) 的天气数据
+2025-12-03 08:17:04 - openmeteo_collector - INFO - 正在获取 HKG (Hong Kong International) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:05 - openmeteo_collector - INFO - HKG: 成功获取 2184 条小时级数据
+2025-12-03 08:17:05 - openmeteo_collector - INFO - HKG: 已采集 2184 条数据，平均风险评分: 2.27
+2025-12-03 08:17:06 - openmeteo_collector - INFO - [2/7] 正在采集 NRT (Tokyo Narita) 的天气数据
+2025-12-03 08:17:06 - openmeteo_collector - INFO - 正在获取 NRT (Tokyo Narita) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:06 - openmeteo_collector - INFO - NRT: 成功获取 2184 条小时级数据
+2025-12-03 08:17:06 - openmeteo_collector - INFO - NRT: 已采集 2184 条数据，平均风险评分: 2.46
+2025-12-03 08:17:07 - openmeteo_collector - INFO - [3/7] 正在采集 HND (Tokyo Haneda) 的天气数据
+2025-12-03 08:17:07 - openmeteo_collector - INFO - 正在获取 HND (Tokyo Haneda) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:07 - openmeteo_collector - INFO - HND: 成功获取 2184 条小时级数据
+2025-12-03 08:17:08 - openmeteo_collector - INFO - HND: 已采集 2184 条数据，平均风险评分: 2.61
+2025-12-03 08:17:08 - openmeteo_collector - INFO - [4/7] 正在采集 KIX (Osaka Kansai) 的天气数据
+2025-12-03 08:17:08 - openmeteo_collector - INFO - 正在获取 KIX (Osaka Kansai) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:09 - openmeteo_collector - INFO - KIX: 成功获取 2184 条小时级数据
+2025-12-03 08:17:09 - openmeteo_collector - INFO - KIX: 已采集 2184 条数据，平均风险评分: 2.34
+2025-12-03 08:17:09 - openmeteo_collector - INFO - [5/7] 正在采集 CTS (Sapporo New Chitose) 的天气数据
+2025-12-03 08:17:09 - openmeteo_collector - INFO - 正在获取 CTS (Sapporo New Chitose) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:10 - openmeteo_collector - INFO - CTS: 成功获取 2184 条小时级数据
+2025-12-03 08:17:10 - openmeteo_collector - INFO - CTS: 已采集 2184 条数据，平均风险评分: 2.46
+2025-12-03 08:17:10 - openmeteo_collector - INFO - [6/7] 正在采集 OKA (Okinawa Naha) 的天气数据
+2025-12-03 08:17:10 - openmeteo_collector - INFO - 正在获取 OKA (Okinawa Naha) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:11 - openmeteo_collector - INFO - OKA: 成功获取 2184 条小时级数据
+2025-12-03 08:17:11 - openmeteo_collector - INFO - OKA: 已采集 2184 条数据，平均风险评分: 2.82
+2025-12-03 08:17:11 - openmeteo_collector - INFO - [7/7] 正在采集 FUK (Fukuoka) 的天气数据
+2025-12-03 08:17:11 - openmeteo_collector - INFO - 正在获取 FUK (Fukuoka) 的历史天气数据: 2025-09-03 至 2025-12-02
+2025-12-03 08:17:12 - openmeteo_collector - INFO - FUK: 成功获取 2184 条小时级数据
+2025-12-03 08:17:12 - openmeteo_collector - INFO - FUK: 已采集 2184 条数据，平均风险评分: 2.30
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 采集完成！共采集 15288 条小时级数据
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 正在聚合日统计数据...
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 日聚合完成，共 637 条记录
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 小时级数据已保存到: D:\hkg_flight_safety_analysis\data\raw\weather_hourly_raw.csv
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 文件大小: 1229383 字节，共 15288 条记录
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 日聚合数据已保存到: D:\hkg_flight_safety_analysis\data\raw\weather_daily_raw.csv
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 文件大小: 44428 字节，共 637 条记录
+2025-12-03 08:17:12 - openmeteo_collector - INFO - ============================================================
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 天气数据采集概况
+2025-12-03 08:17:12 - openmeteo_collector - INFO - ============================================================
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 总记录数（小时级）: 15288
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 总记录数（日级）: 637
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 机场数量: 7
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 日期范围: 2025-09-03 00:00:00 至 2025-12-02 23:00:00
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+各机场天气概况:
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+  CTS (Sapporo New Chitose):
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均气温: 10.6°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最高气温: 26.9°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低气温: -5.2°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     总降水量: 449.1mm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风速: 10.3km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最大阵风: 88.9km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风险评分: 2.46
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险1: 388 小时 (17.8%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险2: 679 小时 (31.1%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险3: 871 小时 (39.9%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险4: 212 小时 (9.7%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险5: 34 小时 (1.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+  FUK (Fukuoka):
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均气温: 20.4°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最高气温: 35.4°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低气温: 5.2°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     总降水量: 365.9mm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风速: 7.3km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最大阵风: 60.1km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风险评分: 2.30
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险1: 441 小时 (20.2%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险2: 778 小时 (35.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险3: 826 小时 (37.8%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险4: 138 小时 (6.3%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险5: 1 小时 (0.0%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+  HKG (Hong Kong International):
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均气温: 25.2°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最高气温: 32.0°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低气温: 13.1°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     总降水量: 410.3mm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风速: 13.1km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最大阵风: 89.3km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风险评分: 2.27
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险1: 471 小时 (21.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险2: 778 小时 (35.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险3: 818 小时 (37.5%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险4: 101 小时 (4.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险5: 16 小时 (0.7%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+  HND (Tokyo Haneda):
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均气温: 18.9°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最高气温: 34.3°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低气温: 5.9°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     总降水量: 392.1mm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风速: 10.0km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最大阵风: 73.4km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风险评分: 2.61
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险1: 257 小时 (11.8%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险2: 515 小时 (23.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险3: 1246 小时 (57.1%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险4: 158 小时 (7.2%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险5: 8 小时 (0.4%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+  KIX (Osaka Kansai):
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均气温: 19.7°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最高气温: 34.3°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低气温: 5.8°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     总降水量: 475.6mm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风速: 7.9km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最大阵风: 68.4km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风险评分: 2.34
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险1: 389 小时 (17.8%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险2: 795 小时 (36.4%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险3: 873 小时 (40.0%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险4: 124 小时 (5.7%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险5: 3 小时 (0.1%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+  NRT (Tokyo Narita):
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均气温: 18.1°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最高气温: 33.9°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低气温: 3.0°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     总降水量: 370.6mm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风速: 10.4km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最大阵风: 76.7km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风险评分: 2.46
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险1: 355 小时 (16.3%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险2: 664 小时 (30.4%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险3: 988 小时 (45.2%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险4: 163 小时 (7.5%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险5: 14 小时 (0.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 
+  OKA (Okinawa Naha):
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     记录数: 2184
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均气温: 26.6°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最高气温: 33.7°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低气温: 17.7°C
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     总降水量: 266.2mm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风速: 14.0km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最大阵风: 72.0km/h
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     最低能见度: nankm
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     平均风险评分: 2.82
+2025-12-03 08:17:12 - openmeteo_collector - INFO -     风险评分分布:
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险1: 257 小时 (11.8%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险2: 255 小时 (11.7%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险3: 1309 小时 (59.9%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险4: 350 小时 (16.0%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO -       风险5: 13 小时 (0.6%)
+2025-12-03 08:17:12 - openmeteo_collector - INFO - ============================================================
+2025-12-03 08:17:12 - openmeteo_collector - INFO - 采集任务完成！

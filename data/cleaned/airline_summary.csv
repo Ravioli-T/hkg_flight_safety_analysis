@@ -1,0 +1,8 @@
+﻿airline_code,airline_name_zh,airline_type,safety_stars,safety_score,product_score,experience_rating,review_count,avg_overall,avg_seat,avg_staff,avg_food,avg_entertainment,avg_value,recommend_rate,comfort_score,flight_count,destinations,composite_score
+CX,国泰航空,full_service,7,100.0,100.0,4.8,9,4.9,,,3.3,2.0,3.0,,49.0,2692,"CTS,FUK,HND,KIX,NRT,OKA",79.6
+JL,日本航空,full_service,7,100.0,100.0,6.3,8,6.5,2.0,,2.0,,,0.0,65.0,1645,"CTS,FUK,HND,KIX,NRT",86.0
+NH,全日空,full_service,7,100.0,100.0,6.5,9,6.7,,5.0,3.5,,,,67.0,189,"HND,KIX,NRT",77.6
+HX,香港航空,full_service,7,100.0,71.4,4.1,9,4.3,,4.0,3.5,3.5,2.0,0.0,43.0,970,"CTS,FUK,KIX,NRT,OKA",77.2
+MH,马来西亚航空,full_service,7,100.0,100.0,4.2,9,6.0,,,1.0,,,0.0,60.0,91,NRT,64.0
+UO,香港快运,low_cost,7,100.0,100.0,1.0,9,3.9,,,5.0,,,100.0,39.0,1623,"FUK,HND,KIX,NRT,OKA",75.6
+MM,乐桃航空,low_cost,5,71.4,14.3,2.5,9,2.9,3.0,4.0,,1.0,,100.0,29.0,126,KIX,46.9

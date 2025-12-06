@@ -1,0 +1,336 @@
+2025-12-03 02:25:55 - airlineratings_collector - INFO - ============================================================
+2025-12-03 02:25:55 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 02:25:55 - airlineratings_collector - INFO - ============================================================
+2025-12-03 02:25:55 - airlineratings_collector - INFO - 开始采集 5 家航空公司的安全评级数据
+2025-12-03 02:25:55 - airlineratings_collector - INFO - [1/5] 处理航空公司: CX
+2025-12-03 02:25:55 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 02:25:57 - airlineratings_collector - INFO - CX: 成功提取数据 - 安全评级: 1, 产品评级: 1
+2025-12-03 02:25:59 - airlineratings_collector - INFO - [2/5] 处理航空公司: UO
+2025-12-03 02:25:59 - airlineratings_collector - INFO - 正在爬取 UO (HK Express): https://www.airlineratings.com/airlines/hk-express/
+2025-12-03 02:26:00 - airlineratings_collector - INFO - UO: 成功提取数据 - 安全评级: 1, 产品评级: 1
+2025-12-03 02:26:03 - airlineratings_collector - INFO - [3/5] 处理航空公司: 9C
+2025-12-03 02:26:03 - airlineratings_collector - INFO - 正在爬取 9C (Spring Airlines): https://www.airlineratings.com/airlines/spring-airlines/
+2025-12-03 02:26:04 - airlineratings_collector - INFO - 9C: 成功提取数据 - 安全评级: 1, 产品评级: 1
+2025-12-03 02:26:07 - airlineratings_collector - INFO - [4/5] 处理航空公司: D7
+2025-12-03 02:26:07 - airlineratings_collector - INFO - 正在爬取 D7 (AirAsia X): https://www.airlineratings.com/airlines/airasia-x/
+2025-12-03 02:26:08 - airlineratings_collector - INFO - D7: 成功提取数据 - 安全评级: 1, 产品评级: 1
+2025-12-03 02:26:10 - airlineratings_collector - INFO - [5/5] 处理航空公司: CI
+2025-12-03 02:26:10 - airlineratings_collector - INFO - 正在爬取 CI (China Airlines): https://www.airlineratings.com/airlines/china-airlines/
+2025-12-03 02:26:12 - airlineratings_collector - INFO - CI: 成功提取数据 - 安全评级: 1, 产品评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 采集完成: 成功 5/5, 失败 0/5
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\safety_ratings_raw.csv
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 文件大小: 681 字节
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 共 5 条记录
+2025-12-03 02:26:12 - airlineratings_collector - INFO - ============================================================
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 采集结果摘要
+2025-12-03 02:26:12 - airlineratings_collector - INFO - ============================================================
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 总航空公司数: 5
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 成功采集: 5
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 采集失败: 0
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 
+成功采集的数据:
+2025-12-03 02:26:12 - airlineratings_collector - INFO -   CX (Cathay Pacific):
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     安全评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     产品评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -   UO (HK Express):
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     安全评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     产品评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -   9C (Spring Airlines):
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     安全评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     产品评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -   D7 (AirAsia X):
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     安全评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     产品评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -   CI (China Airlines):
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     安全评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     产品评级: 1
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 02:26:12 - airlineratings_collector - INFO - ============================================================
+2025-12-03 02:26:12 - airlineratings_collector - INFO - 采集任务完成！
+2025-12-03 07:34:22 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:34:22 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 07:34:22 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:34:22 - airlineratings_collector - INFO - 开始采集 8 家航空公司的安全评级数据
+2025-12-03 07:34:22 - airlineratings_collector - INFO - [1/8] 处理航空公司: CX
+2025-12-03 07:34:22 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 07:35:14 - airlineratings_collector - ERROR - CX: 连接错误 - HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/cathay-pacific/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.airlineratings.com', port=443): Read timed out. (read timeout=10)"))
+2025-12-03 07:35:16 - airlineratings_collector - INFO - [2/8] 处理航空公司: JL
+2025-12-03 07:35:16 - airlineratings_collector - INFO - 正在爬取 JL (Japan Airlines): https://www.airlineratings.com/airlines/japan-airlines/
+2025-12-03 07:35:51 - airlineratings_collector - WARNING - 用户中断采集
+2025-12-03 07:39:09 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:39:09 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 07:39:09 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:39:09 - airlineratings_collector - INFO - 开始采集 8 家航空公司的安全评级数据
+2025-12-03 07:39:09 - airlineratings_collector - INFO - [1/8] 处理航空公司: CX
+2025-12-03 07:39:09 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 07:40:01 - airlineratings_collector - ERROR - CX: 连接错误 - HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/cathay-pacific/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.airlineratings.com', port=443): Read timed out. (read timeout=10)"))
+2025-12-03 07:40:03 - airlineratings_collector - INFO - [2/8] 处理航空公司: JL
+2025-12-03 07:40:03 - airlineratings_collector - INFO - 正在爬取 JL (Japan Airlines): https://www.airlineratings.com/airlines/japan-airlines/
+2025-12-03 07:40:42 - airlineratings_collector - WARNING - 用户中断采集
+2025-12-03 07:41:37 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:41:37 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 07:41:37 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:41:37 - airlineratings_collector - INFO - 开始采集 8 家航空公司的安全评级数据
+2025-12-03 07:41:37 - airlineratings_collector - INFO - [1/8] 处理航空公司: CX
+2025-12-03 07:41:37 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 07:42:56 - airlineratings_collector - WARNING - CX: 连接错误（第1次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/cathay-pacific/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.airlineratings.com', port=443): Read timed out. (read timeout=15)"))，5秒后重试...
+2025-12-03 07:43:01 - airlineratings_collector - INFO - CX: 第2次尝试爬取...
+2025-12-03 07:43:16 - airlineratings_collector - WARNING - 用户中断采集
+2025-12-03 07:50:14 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:50:14 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 07:50:14 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:50:14 - airlineratings_collector - INFO - 开始采集 8 家航空公司的安全评级数据
+2025-12-03 07:50:14 - airlineratings_collector - INFO - [1/8] 处理航空公司: CX
+2025-12-03 07:50:14 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 07:50:45 - airlineratings_collector - INFO - CX: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 4.8
+2025-12-03 07:50:48 - airlineratings_collector - INFO - [2/8] 处理航空公司: JL
+2025-12-03 07:50:48 - airlineratings_collector - INFO - 正在爬取 JL (Japan Airlines): https://www.airlineratings.com/airlines/japan-airlines/
+2025-12-03 07:50:49 - airlineratings_collector - INFO - JL: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 6.3
+2025-12-03 07:50:51 - airlineratings_collector - INFO - [3/8] 处理航空公司: NH
+2025-12-03 07:50:51 - airlineratings_collector - INFO - 正在爬取 NH (All Nippon Airways): https://www.airlineratings.com/airlines/all-nippon-airways/
+2025-12-03 07:51:12 - airlineratings_collector - WARNING - NH: 请求异常（第1次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/all-nippon-airways (Caused by ResponseError('too many 500 error responses'))，3秒后重试...
+2025-12-03 07:51:15 - airlineratings_collector - INFO - NH: 第2次尝试爬取...
+2025-12-03 07:51:33 - airlineratings_collector - WARNING - NH: 请求异常（第2次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/all-nippon-airways (Caused by ResponseError('too many 500 error responses'))，6秒后重试...
+2025-12-03 07:51:39 - airlineratings_collector - INFO - NH: 第3次尝试爬取...
+2025-12-03 07:51:53 - airlineratings_collector - ERROR - NH: 请求异常（已重试3次）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/all-nippon-airways (Caused by ResponseError('too many 500 error responses'))
+2025-12-03 07:51:56 - airlineratings_collector - INFO - [4/8] 处理航空公司: HX
+2025-12-03 07:51:56 - airlineratings_collector - INFO - 正在爬取 HX (Hong Kong Airlines): https://www.airlineratings.com/airlines/hong-kong-airlines/
+2025-12-03 07:51:57 - airlineratings_collector - INFO - HX: 成功提取数据 - 安全评级: 7, 产品评级: 5, 乘客体验: 4.1
+2025-12-03 07:51:59 - airlineratings_collector - INFO - [5/8] 处理航空公司: MH
+2025-12-03 07:51:59 - airlineratings_collector - INFO - 正在爬取 MH (Malaysia Airlines): https://www.airlineratings.com/airlines/malaysia-airlines/
+2025-12-03 07:52:00 - airlineratings_collector - INFO - MH: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 4.2
+2025-12-03 07:52:03 - airlineratings_collector - INFO - [6/8] 处理航空公司: UO
+2025-12-03 07:52:03 - airlineratings_collector - INFO - 正在爬取 UO (HK Express): https://www.airlineratings.com/airlines/hk-express/
+2025-12-03 07:52:04 - airlineratings_collector - INFO - UO: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 1.0
+2025-12-03 07:52:07 - airlineratings_collector - INFO - [7/8] 处理航空公司: MM
+2025-12-03 07:52:07 - airlineratings_collector - INFO - 正在爬取 MM (Peach Aviation): https://www.airlineratings.com/airlines/peach-aviation/
+2025-12-03 07:52:24 - airlineratings_collector - WARNING - MM: 请求异常（第1次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/peach-aviation (Caused by ResponseError('too many 500 error responses'))，3秒后重试...
+2025-12-03 07:52:27 - airlineratings_collector - INFO - MM: 第2次尝试爬取...
+2025-12-03 07:52:42 - airlineratings_collector - WARNING - MM: 请求异常（第2次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/peach-aviation (Caused by ResponseError('too many 500 error responses'))，6秒后重试...
+2025-12-03 07:52:48 - airlineratings_collector - INFO - MM: 第3次尝试爬取...
+2025-12-03 07:53:04 - airlineratings_collector - ERROR - MM: 请求异常（已重试3次）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/peach-aviation (Caused by ResponseError('too many 500 error responses'))
+2025-12-03 07:53:06 - airlineratings_collector - INFO - [8/8] 处理航空公司: HB
+2025-12-03 07:53:06 - airlineratings_collector - INFO - 正在爬取 HB (Greater Bay Airlines): https://www.airlineratings.com/airlines/greater-bay-airlines/
+2025-12-03 07:53:21 - airlineratings_collector - WARNING - HB: 请求异常（第1次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))，3秒后重试...
+2025-12-03 07:53:24 - airlineratings_collector - INFO - HB: 第2次尝试爬取...
+2025-12-03 07:53:38 - airlineratings_collector - WARNING - HB: 请求异常（第2次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))，6秒后重试...
+2025-12-03 07:53:44 - airlineratings_collector - INFO - HB: 第3次尝试爬取...
+2025-12-03 07:53:59 - airlineratings_collector - ERROR - HB: 请求异常（已重试3次）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))
+2025-12-03 07:53:59 - airlineratings_collector - INFO - 采集完成: 成功 5/8, 失败 3/8
+2025-12-03 07:53:59 - airlineratings_collector - ERROR - 保存数据时发生错误: [Errno 13] Permission denied: 'D:\\hkg_flight_safety_analysis\\data\\raw\\safety_ratings_raw.csv'
+Traceback (most recent call last):
+  File "D:\hkg_flight_safety_analysis\collectors\02_airlineratings_collector.py", line 631, in main
+    df.to_csv(output_file, index=False, encoding='utf-8-sig')
+  File "D:\anaconda3\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\site-packages\pandas\core\generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "D:\anaconda3\Lib\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ^^^^^^^^^^^
+  File "D:\anaconda3\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+PermissionError: [Errno 13] Permission denied: 'D:\\hkg_flight_safety_analysis\\data\\raw\\safety_ratings_raw.csv'
+2025-12-03 07:54:34 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:54:34 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 07:54:34 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:54:34 - airlineratings_collector - INFO - 开始采集 8 家航空公司的安全评级数据
+2025-12-03 07:54:34 - airlineratings_collector - INFO - [1/8] 处理航空公司: CX
+2025-12-03 07:54:34 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 07:54:41 - airlineratings_collector - INFO - CX: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 4.8
+2025-12-03 07:54:44 - airlineratings_collector - INFO - [2/8] 处理航空公司: JL
+2025-12-03 07:54:44 - airlineratings_collector - INFO - 正在爬取 JL (Japan Airlines): https://www.airlineratings.com/airlines/japan-airlines/
+2025-12-03 07:54:45 - airlineratings_collector - INFO - JL: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 6.3
+2025-12-03 07:54:48 - airlineratings_collector - INFO - [3/8] 处理航空公司: NH
+2025-12-03 07:54:48 - airlineratings_collector - INFO - 正在爬取 NH (All Nippon Airways): https://www.airlineratings.com/airlines/all-nippon-airways-ana/
+2025-12-03 07:54:52 - airlineratings_collector - INFO - NH: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 6.5
+2025-12-03 07:54:55 - airlineratings_collector - INFO - [4/8] 处理航空公司: HX
+2025-12-03 07:54:55 - airlineratings_collector - INFO - 正在爬取 HX (Hong Kong Airlines): https://www.airlineratings.com/airlines/hong-kong-airlines/
+2025-12-03 07:54:56 - airlineratings_collector - INFO - HX: 成功提取数据 - 安全评级: 7, 产品评级: 5, 乘客体验: 4.1
+2025-12-03 07:54:59 - airlineratings_collector - INFO - [5/8] 处理航空公司: MH
+2025-12-03 07:54:59 - airlineratings_collector - INFO - 正在爬取 MH (Malaysia Airlines): https://www.airlineratings.com/airlines/malaysia-airlines/
+2025-12-03 07:55:00 - airlineratings_collector - INFO - MH: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 4.2
+2025-12-03 07:55:02 - airlineratings_collector - INFO - [6/8] 处理航空公司: UO
+2025-12-03 07:55:02 - airlineratings_collector - INFO - 正在爬取 UO (HK Express): https://www.airlineratings.com/airlines/hk-express/
+2025-12-03 07:55:03 - airlineratings_collector - INFO - UO: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 1.0
+2025-12-03 07:55:06 - airlineratings_collector - INFO - [7/8] 处理航空公司: MM
+2025-12-03 07:55:06 - airlineratings_collector - INFO - 正在爬取 MM (Peach Aviation): https://www.airlineratings.com/airlines/peach-air/
+2025-12-03 07:55:07 - airlineratings_collector - INFO - MM: 成功提取数据 - 安全评级: 5, 产品评级: 1, 乘客体验: 2.5
+2025-12-03 07:55:09 - airlineratings_collector - INFO - [8/8] 处理航空公司: HB
+2025-12-03 07:55:09 - airlineratings_collector - INFO - 正在爬取 HB (Greater Bay Airlines): https://www.airlineratings.com/airlines/greater-bay-airlines/
+2025-12-03 07:55:23 - airlineratings_collector - WARNING - HB: 请求异常（第1次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))，3秒后重试...
+2025-12-03 07:55:26 - airlineratings_collector - INFO - HB: 第2次尝试爬取...
+2025-12-03 07:55:41 - airlineratings_collector - WARNING - HB: 请求异常（第2次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))，6秒后重试...
+2025-12-03 07:55:47 - airlineratings_collector - INFO - HB: 第3次尝试爬取...
+2025-12-03 07:56:02 - airlineratings_collector - ERROR - HB: 请求异常（已重试3次）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 采集完成: 成功 7/8, 失败 1/8
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\safety_ratings_raw.csv
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 文件大小: 1127 字节
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 共 8 条记录
+2025-12-03 07:56:02 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 采集结果摘要
+2025-12-03 07:56:02 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 总航空公司数: 8
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 成功采集: 7
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 采集失败: 1
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 
+成功采集的数据:
+2025-12-03 07:56:02 - airlineratings_collector - INFO -   CX (Cathay Pacific):
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     乘客体验评分: 4.8
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -   JL (Japan Airlines):
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     乘客体验评分: 6.3
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -   NH (All Nippon Airways):
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     乘客体验评分: 6.5
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -   HX (Hong Kong Airlines):
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     产品评级: 5.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     乘客体验评分: 4.1
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -   MH (Malaysia Airlines):
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     乘客体验评分: 4.2
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -   UO (HK Express):
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     乘客体验评分: 1.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -   MM (Peach Aviation):
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     安全评级: 5.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     产品评级: 1.0
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     乘客体验评分: 2.5
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     IOSA认证: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     无死亡事故年数: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO -     COVID评级: None
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 
+采集失败的航空公司:
+2025-12-03 07:56:02 - airlineratings_collector - WARNING -   HB (Greater Bay Airlines): https://www.airlineratings.com/airlines/greater-bay-airlines/
+2025-12-03 07:56:02 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:56:02 - airlineratings_collector - INFO - 采集任务完成！
+2025-12-03 07:58:45 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:58:45 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 07:58:45 - airlineratings_collector - INFO - ============================================================
+2025-12-03 07:58:45 - airlineratings_collector - INFO - 开始采集 8 家航空公司的安全评级数据
+2025-12-03 07:58:45 - airlineratings_collector - INFO - [1/8] 处理航空公司: CX
+2025-12-03 07:58:45 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 07:58:56 - airlineratings_collector - INFO - CX: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 4.8
+2025-12-03 07:58:59 - airlineratings_collector - INFO - [2/8] 处理航空公司: JL
+2025-12-03 07:58:59 - airlineratings_collector - INFO - 正在爬取 JL (Japan Airlines): https://www.airlineratings.com/airlines/japan-airlines/
+2025-12-03 07:59:00 - airlineratings_collector - INFO - JL: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 6.3
+2025-12-03 07:59:02 - airlineratings_collector - INFO - [3/8] 处理航空公司: NH
+2025-12-03 07:59:02 - airlineratings_collector - INFO - 正在爬取 NH (All Nippon Airways): https://www.airlineratings.com/airlines/all-nippon-airways-ana/
+2025-12-03 07:59:03 - airlineratings_collector - INFO - NH: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 6.5
+2025-12-03 07:59:06 - airlineratings_collector - INFO - [4/8] 处理航空公司: HX
+2025-12-03 07:59:06 - airlineratings_collector - INFO - 正在爬取 HX (Hong Kong Airlines): https://www.airlineratings.com/airlines/hong-kong-airlines/
+2025-12-03 07:59:07 - airlineratings_collector - INFO - HX: 成功提取数据 - 安全评级: 7, 产品评级: 5, 乘客体验: 4.1
+2025-12-03 07:59:10 - airlineratings_collector - INFO - [5/8] 处理航空公司: MH
+2025-12-03 07:59:10 - airlineratings_collector - INFO - 正在爬取 MH (Malaysia Airlines): https://www.airlineratings.com/airlines/malaysia-airlines/
+2025-12-03 07:59:11 - airlineratings_collector - INFO - MH: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 4.2
+2025-12-03 07:59:13 - airlineratings_collector - INFO - [6/8] 处理航空公司: UO
+2025-12-03 07:59:13 - airlineratings_collector - INFO - 正在爬取 UO (HK Express): https://www.airlineratings.com/airlines/hk-express/
+2025-12-03 07:59:14 - airlineratings_collector - INFO - UO: 成功提取数据 - 安全评级: 7, 产品评级: 7, 乘客体验: 1.0
+2025-12-03 07:59:16 - airlineratings_collector - INFO - [7/8] 处理航空公司: MM
+2025-12-03 07:59:16 - airlineratings_collector - INFO - 正在爬取 MM (Peach Aviation): https://www.airlineratings.com/airlines/peach-air/
+2025-12-03 07:59:17 - airlineratings_collector - INFO - MM: 成功提取数据 - 安全评级: 5, 产品评级: 1, 乘客体验: 2.5
+2025-12-03 07:59:20 - airlineratings_collector - INFO - [8/8] 处理航空公司: HB
+2025-12-03 07:59:20 - airlineratings_collector - INFO - 正在爬取 HB (Greater Bay Airlines): https://www.airlineratings.com/airlines/greater-bay-airlines/
+2025-12-03 07:59:34 - airlineratings_collector - WARNING - HB: 请求异常（第1次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))，3秒后重试...
+2025-12-03 07:59:37 - airlineratings_collector - INFO - HB: 第2次尝试爬取...
+2025-12-03 07:59:52 - airlineratings_collector - WARNING - HB: 请求异常（第2次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))，6秒后重试...
+2025-12-03 07:59:58 - airlineratings_collector - INFO - HB: 第3次尝试爬取...
+2025-12-03 08:00:12 - airlineratings_collector - ERROR - HB: 请求异常（已重试3次）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/greater-bay-airlines (Caused by ResponseError('too many 500 error responses'))
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 采集完成: 成功 7/8, 失败 1/8
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 数据已成功保存到: D:\hkg_flight_safety_analysis\data\raw\safety_ratings_raw.csv
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 文件大小: 1055 字节
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 共 8 条记录
+2025-12-03 08:00:12 - airlineratings_collector - INFO - ============================================================
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 采集结果摘要
+2025-12-03 08:00:12 - airlineratings_collector - INFO - ============================================================
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 总航空公司数: 8
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 成功采集: 7
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 采集失败: 1
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 
+成功采集的数据:
+2025-12-03 08:00:12 - airlineratings_collector - INFO -   CX (Cathay Pacific):
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     乘客体验评分: 4.8
+2025-12-03 08:00:12 - airlineratings_collector - INFO -   JL (Japan Airlines):
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     乘客体验评分: 6.3
+2025-12-03 08:00:12 - airlineratings_collector - INFO -   NH (All Nippon Airways):
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     乘客体验评分: 6.5
+2025-12-03 08:00:12 - airlineratings_collector - INFO -   HX (Hong Kong Airlines):
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     产品评级: 5.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     乘客体验评分: 4.1
+2025-12-03 08:00:12 - airlineratings_collector - INFO -   MH (Malaysia Airlines):
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     乘客体验评分: 4.2
+2025-12-03 08:00:12 - airlineratings_collector - INFO -   UO (HK Express):
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     安全评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     产品评级: 7.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     乘客体验评分: 1.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -   MM (Peach Aviation):
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     安全评级: 5.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     产品评级: 1.0
+2025-12-03 08:00:12 - airlineratings_collector - INFO -     乘客体验评分: 2.5
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 
+采集失败的航空公司:
+2025-12-03 08:00:12 - airlineratings_collector - WARNING -   HB (Greater Bay Airlines): https://www.airlineratings.com/airlines/greater-bay-airlines/
+2025-12-03 08:00:12 - airlineratings_collector - INFO - ============================================================
+2025-12-03 08:00:12 - airlineratings_collector - INFO - 采集任务完成！
+2025-12-03 08:06:37 - airlineratings_collector - INFO - ============================================================
+2025-12-03 08:06:37 - airlineratings_collector - INFO - 航空公司安全评级数据采集器
+2025-12-03 08:06:37 - airlineratings_collector - INFO - ============================================================
+2025-12-03 08:06:37 - airlineratings_collector - INFO - 开始采集 7 家航空公司的安全评级数据
+2025-12-03 08:06:37 - airlineratings_collector - INFO - [1/7] 处理航空公司: CX
+2025-12-03 08:06:37 - airlineratings_collector - INFO - 正在爬取 CX (Cathay Pacific): https://www.airlineratings.com/airlines/cathay-pacific/
+2025-12-03 08:07:29 - airlineratings_collector - WARNING - CX: 连接错误（第1次尝试）- HTTPSConnectionPool(host='www.airlineratings.com', port=443): Max retries exceeded with url: /airlines/cathay-pacific/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.airlineratings.com', port=443): Read timed out. (read timeout=10)"))，5秒后重试...
+2025-12-03 08:07:34 - airlineratings_collector - INFO - CX: 第2次尝试爬取...
+2025-12-03 08:07:54 - airlineratings_collector - WARNING - 用户中断采集
